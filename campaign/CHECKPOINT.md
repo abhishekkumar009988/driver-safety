@@ -9,10 +9,10 @@
 
 | Metric | Value |
 |---|---|
-| Confirmed sends (Gmail Sent, PDF attached) | **14** |
-| Remaining to 300 | **286** |
-| Gurugram / Gurgaon | 6 |
-| Noida | 4 |
+| Confirmed sends (Gmail Sent, PDF attached) | **17** |
+| Remaining to 300 | **283** |
+| Gurugram / Gurgaon | 7 |
+| Noida | 6 |
 | Faridabad | 2 |
 | Delhi / New Delhi | 1 |
 | Greater Noida | 1 |
@@ -35,6 +35,9 @@
 | 12 | GradRight | Data Analyst Intern (₹25k) | Gurugram | people@gradright.com | `1a2c722afeecc966` |
 | 13 | VAAU Technosoft | Full-Stack Dev Intern / Fresher (up to ₹2L p.a.) | Greater Noida | hr@vaautech.com | `1a2c724b1cba0d9d` |
 | 14 | Softsynth Software Solutions | Python Full Stack Developer (Fresher / Trainee) | Faridabad | info@softsynth.in | `1a2c726d05df91e8` |
+| 15 | Essence Software Solutions | PHP Developer (0–6 months) | Gurugram | hr@essencesoftwares.com | `1a2c72e81f416bbc` |
+| 16 | ARCLOGIQ | Software Developer Intern (→ full-time) | Noida | rahul@arclogiq.com | `1a2c72e8396a6304` |
+| 17 | Chetu Inc. | Python / Django Developer | Noida | anamikas2@chetu.com | `1a2c72ebe72b5b57` |
 
 Plus one non-application reply sent in an existing thread: Zaystack (Gurugram, Robotics & Physical AI Intern) — message `1a2c72520facf665`, confirming readiness for their upcoming hands-on coding test.
 
