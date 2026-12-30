@@ -242,3 +242,33 @@ Three more verified addresses with published emails, appended to the queue:
 HireDoor job pages: high yield, because "Mail to <address>" is printed in the public page text. Two passes, ten addresses, of which three were rejected on pay or address type.
 
 Everything else was thin this pass. Polymath AI, Noise, Apna Mart, eBasics - all the good NCR internships at Rs 25-40k turned out to be form submissions with no published address. Telegram is exhausted back to August 2026 (posts 4985-5011 were all experienced, Pune, Mumbai, Singapore, Gwalior, Jaipur or unpaid). General web search returns 2022-2023 Scribd and Google Groups dumps with addresses redacted.
+
+## Pass 3 - queue now 19
+
+| # | Draft ID | To | Company / role | Location / pay |
+|---|---|---|---|---|
+| 17 | `r7765240753368808450` | nitika.jhamb@thewitslab.com | Wits Innovation Lab - Full-Stack Developer Intern | Remote (Mohali base), Rs 20-25k |
+| 18 | `r-2962518784304759899` | hr@babaclick.com | Babaclick - Full Stack + AI Engineer Intern (+PPO) | **Gurugram**, Rs 40,000/mo, 2026-2028 batch |
+| 19 | `r-210941769886900768` | hi@grae-ai.com | Grae AI - AI + Fullstack Intern (+PPO) | Remote / Bengaluru, Rs 40,000/mo, 2026-2027 batch |
+
+- Babaclick and Grae AI both dictate their own subject lines and both were used verbatim. Babaclick caveat: the foundit copy of a Babaclick AI-native role is marked "Position Closed", and Carrerlift showed an end date, so that draft carries a hedge asking to be considered for a later intake. Babaclick also wants a production shipping record and PR/review experience; the draft states plainly that neither exists.
+- Grae AI wants LLM/agent integration, fine-tuning and model evaluation; the draft concedes no fine-tuning and no production LLM integration.
+
+## New address source: Carrerlift
+
+`carrerlift.in` job pages print "Applying for <role> · to <address>" in the public page body, the same way HireDoor prints "Mail to". That is how Babaclick (`hr@babaclick.com`) and Grae AI (`hi@grae-ai.com`) were found. Two aggregators now confirmed as address sources: HireDoor and Carrerlift. Both also state batch, stipend and work mode on the same page.
+
+## Rejected this pass
+
+- **EKAANT** (remote, Rs 15,000, 2027-2029 batch), **Hidani Tech** (remote, Rs 20,000, 2027-2028), **C-DOT** (Noida/Bengaluru, Rs 50,000), **Thales** (Noida, Rs 40,000), **Noise** (Gurugram, Rs 40,000), **OnGrid**, **Polymath AI**, **Agoda** (Gurugram, deadline 22 Nov 2026 passed) - all form submissions, no published address.
+- **Byte Byte Workshop** - personal Gmail contact, excluded by rule.
+- **Startup Backed by Amoolya Capital** - Rs 5,000/month, sub-floor and form-only.
+- Naukri, Glassdoor, SimplyHired and Indeed results were all "Easy Apply" portals with no addresses; that whole family of sites is not usable for email outreach.
+
+## Sixth consecutive rate-limit block
+
+`send_draft` on `r5884910135263102610` failed again at the start of pass 3 with `rate_limited`. Confirmed sends remain **39**, queue **19**.
+
+## Honest read on the 50 target
+
+Across three passes the email channel has produced 19 total drafts (13 before this turn's two, plus 6 from earlier turns) and zero sends, because Gmail refuses every send. Address discovery is still yielding roughly 2-3 new usable addresses per pass, and every pass now costs several searches that return portal-only listings. At this rate 50 more *verified email applications* is roughly 12-15 further passes. The accelerator remains portal applications (Polymath AI, Noise, Apna Mart, Thales, C-DOT, GoKwik, JLL, ixigo, Wattmonk, careersat.tech's 98 roles), which need the candidate's approval and are not email.
