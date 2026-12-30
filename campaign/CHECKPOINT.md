@@ -494,3 +494,25 @@ Agentra AI (AI/ML Intern, Gurugram, Rs 25,000-30,000, batch 2026-27, no email pu
 ## Fourteenth consecutive send block
 
 One `send_draft` attempt this pass, on SYplat Labs `r-7141734420286248808`, after Mployix, ZeroForg and WeLaunch. `rate_limited`. **Sends remain 39. Unsent queue is now 43 drafts.**
+
+## Pass 10 — one draft, one caught mistake
+
+The `"How to apply Mail to"` phrase search has now been run six ways and is saturating: it returns the same ten to fifteen HireDoor pages. New variants tried this pass - `"Interested candidates can send their resume to"`, `"Share your resume at"`, `"send your updated resume to"` - surface mostly Indeed and Glassdoor aggregator listings with no address, a few Telegram channel dumps, and one Scribd referral sheet with every address redacted to `[Link]`.
+
+Two genuine finds, one of them a trap.
+
+**ROVA AI, Gurugram - AI Engineering Intern, 3-6 months, `careers@getrova.ai`.** Published on the employer's own job post with an instruction to use the subject `Application for AI Engineering Internship`, honoured verbatim in draft `r-3522573391652630619`. The stipend is stated only as "as per company standards", so the draft asks for the figure rather than assuming it - the no-unpaid-roles rule cannot be satisfied by silence.
+
+### The Olbrain trap, caught before sending
+
+A search hit pointed at `olbrain.com/smartest-16/`: an agentic AI assessment internship at Sector 65 Gurugram, Rs 25,000/month, six months, PPO to full-time, "open to all, no degree required", with `careers@olbrain.com` published as "the only way into engineering at Olbrain". It read as the single best fit found in the whole campaign - agentic AI, NCR, paid, explicitly welcoming students.
+
+A full draft was written. Then the page was fetched to confirm the cohort dates, and `/smartest-16/` redirected to `olbrain.com/careers`, which reads: **"Not hiring right now. We have no open roles and aren't taking applications at the moment."** The Smartest-16 page was a stale July 2026 cohort with "next one opens 1 January 2027" printed on it.
+
+Draft `r-3932737870125469037` was **deleted**, not sent. Sending it would have meant emailing a company that has publicly said it is not accepting applications, which is the opposite of a genuine application. Re-check Olbrain in the first week of January 2027 when the batch is due to reopen; the address and the assessment format are recorded here for that purpose.
+
+This is the second time this campaign has had to withdraw something after verification rather than before. It is worth logging plainly: the search-result snippet is not the source, the employer's page is.
+
+## Fifteenth consecutive send block
+
+One attempt, ixigo `r7514289543926285386`. `rate_limited`. **Sends remain 39.** Unsent queue is **44 drafts** after the Olbrain deletion.
