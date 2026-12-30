@@ -9,8 +9,8 @@
 
 | Metric | Value |
 |---|---|
-| Confirmed sends (Gmail Sent, PDF attached) | **21** |
-| Remaining to 300 | **279** |
+| Confirmed sends (Gmail Sent, PDF attached) | **34** |
+| Remaining to 300 | **266** |
 | Gurugram / Gurgaon | 9 |
 | Noida | 7 |
 | Faridabad | 2 |
@@ -104,6 +104,10 @@ Emails surfaced this way: ENCO `Talent@enco.in`, Footprints `nidhi.garg@footprin
 **Already contacted earlier in the campaign (do not resend):** ixigo, Hanging Panda, AYE Finance, Alcovia.
 
 **Rejected on scope/eligibility:** AstroTalk (1-3 yrs), PineQ Lab (Java, 2023-2026 batch), Beroe (spreadsheet-heavy procurement analytics), Skylar Technology (MCA 2026 only), Sowaka / Provana / Otoma8 (email premium-hidden), TGH (2023-2026), all remote-only roles (Xocket, Digital Back Office, BuiltbyGSV, GoAified) because the brief is Delhi NCR.
+
+## Scope change - 30 Dec 2026: remote-India approved
+
+The candidate explicitly widened the geography rule to allow **remote-India** roles. 13 remote applications were sent (rows 22-34): Orchested AI, Tndrr, RINNOVAR, Cynapto, TeamLease RegTech, Orbosis Global, i3 Digital Health, Hasamex, BuiltbyGSV, Xocket Data Labs, Wits Innovation Lab, Kovaan, Mordor Intelligence. On-site roles outside NCR (Udaipur, Mohali, Hyderabad, Pune, Chennai, Mumbai) remain out of scope.
 
 ## Supply ceiling on the NCR-only rule - 30 Dec 2026
 
