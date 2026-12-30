@@ -516,3 +516,23 @@ This is the second time this campaign has had to withdraw something after verifi
 ## Fifteenth consecutive send block
 
 One attempt, ixigo `r7514289543926285386`. `rate_limited`. **Sends remain 39.** Unsent queue is **44 drafts** after the Olbrain deletion.
+
+## Pass 11 — AIQuest, and the queue manifest
+
+**AIQuest, Delhi NCR hybrid or fully remote — `careers@aiquest.in`.** The best fit of the whole campaign, found on the employer's own careers page (`aiquest.in/careers/ai-intern`) rather than through any aggregator. Paid AI engineering internship building agentic AI in LangGraph, RAG with pgvector, LLM evals with DeepEval, and voice agents, explicitly for final-year students and recent graduates, hybrid from Delhi NCR with fully remote on request, path to full-time. Their page asks for four things up front - CV, graduation year, links to code, and start date - so the draft leads with all four and then answers the must-have list item by item. Draft `r-6533859761279661873`, subject `AI Engineering Internship` verbatim.
+
+The honest reckoning in that draft is the sharpest in the campaign: he has not shipped a LangGraph graph with tool calling and retrieval, cloud deployment is partial, and he has no voice AI experience at all. Against that, his 84-scan test set that took missing vehicle numbers from 70 to 0 is a genuine small eval loop, and the draft calls it exactly that - a small eval loop, not a benchmark.
+
+**Polymath AI** (Software Engineering Intern, Delhi NCR / Remote, Rs 30,000/month, batch 2025-2028) is an excellent fit but applies through an Apply button, and the tracking site JobLagGayi routes to a Google form. No address published, so no draft.
+
+### Channel yield, measured
+
+The `"How to apply Mail to"` phrase search is exhausted: six phrasings, same ten to fifteen pages. FundoCareer pages do republish the employer's mail line (that is how ROVA surfaced) but a targeted search returned only the ROVA page. freehire.me hides the address as `[HIDDEN TEXT]`. Jobfound strips it to `[email protected]`. Scribd referral sheets redact to `[Link]`. The one channel that reliably prints addresses is the employer's own careers page - AIQuest and ROVA both came from there, and both required knowing the company name first.
+
+### The queue manifest
+
+New artifact `campaign/SEND_QUEUE.md`: all 45 drafts listed in send order, Tier 1 (best fifteen) first, with company, role, location, pay and draft ID, plus a do-not-send section for the AAVILabs bond and the BloomSocial Founder's Office role. Written because sixteen turns of failed sends have made the queue - not the search - the actual bottleneck, and because 45 finished applications that the user cannot see are worth less than 45 they can find in ten seconds.
+
+## Sixteenth consecutive send block
+
+One attempt, Orchested AI `r6855759389557541146`. `rate_limited`. **Sends remain 39. Queue: 45 drafts.**
