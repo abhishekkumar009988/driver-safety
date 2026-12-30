@@ -455,3 +455,42 @@ Portal-only totals now sit well past twenty. None of them counts as an email app
 ## Thirteenth consecutive send block
 
 `send_draft` attempted this pass on WeLaunch `r6945592734070141274`, after Mployix and ZeroForg in the previous pass. All `rate_limited`. **Confirmed sends remain 39. Unsent queue is 33 drafts.**
+
+## Pass 9 — THE METHOD THAT WORKS: search for "How to apply Mail to"
+
+Passes 7 and 8 concluded the address well was dry after 34 fetches for 6 addresses. That conclusion was wrong, and the error was mine: I was fetching HireDoor listing pages, which never show addresses, and paging through 1,324 jobs one detail page at a time. The addresses are indexed by search engines inside the job page text.
+
+A web search for `hiredoor.in "How to apply Mail to" <role> <city>` returns the job page with the address printed verbatim in the snippet, alongside stipend, batch and work mode. **Two searches produced ten qualified employers.** That is roughly 10 addresses for 4 queries, against 6 addresses for 34 fetches the other way.
+
+### Ten new applications drafted this pass
+
+| Employer | Role | Mode | Pay | Batch | Address | Draft |
+|---|---|---|---|---|---|---|
+| ixigo | AI Intern | Gurugram on-site, 2 months | Rs 35,000 | 2026-28 | `Asmita.pant@travenues.com` | `r7514289543926285386` |
+| Hanging Panda | Python Developer Intern (+PPO) | Noida on-site, 6 months | Rs 25,000 | 2025-27 | `hr@hangingpanda.com` | `r-6605291650483800295` |
+| AYE Finance | Software Engineering Intern (+PPO) | Gurugram on-site | est. Rs 25,000 | 2026-28 | `aman.trivedi@ayefin.com` | `r3326921640111736904` |
+| Beroe | Data Analytics Intern (+PPO) | Noida on-site | Rs 25,000 | 2025-27 | `smitha@beroe-inc.com` | `r6416361194799524691` |
+| Xocket Data Labs | Software Engineering Intern | Remote, 40 hrs/wk, 6 months | Rs 50,000 | 2026-28 | `hello@fynolabs.si` | `r-1562975656288542201` |
+| SimViz Labs | Software Engineering Intern (PPO) | Remote | Rs 25,000-30,000 | 2026-28 | `careers@simvizlabs.com` | `r-1150284947543412449` |
+| RINNOVAR | AI/ML Engineering Intern (PPO) | Remote | Rs 25,000 | 2026-28 | `hr@rinnovar.com` | `r5686993218452155480` |
+| Orchested AI | AI Engineer Intern | Remote | Rs 25,000 | 2026-28 | `hello@orchestedai.com` | `r6855759389557541146` |
+| Tndrr | AI/ML Intern (PPO) | Remote | Rs 20,000-25,000 | 2026-28 | `info@tndrr.in` | `r-8665813127194046360` |
+| GeminiSoft | Software Engineer Intern | Remote | Rs 20,000 | 2026-28 | `careers@geminisoft.in` | `r3442158965979894806` |
+
+**Unsolicited rejections, so the filter is visible:** Flam (Bengaluru on-site, Rs 40,000), Kotak Neo (Mumbai on-site), Uplabh (Bengaluru), Predigle (Chennai), Ajark IT (Hyderabad), EY Full Stack (Chennai), V Solutions (Hyderabad), PCDS Infotech (Mumbai), Pragyana R.I.S.E. AI (Pune) - all fail the NCR-or-remote rule - and TechX Labs (`sumit@techx.dev`) because it states a preference for Master's and above. Cloud Agentra publishes `careers@cloudagentra.com` but has no intern role, only senior full-time seats, so no application was written.
+
+**One address refused:** Provana (Noida, AI Intern, Rs 25,000-30,000, batch 2026-28) is an excellent fit, but HireDoor serves `hidden@premium.mail` for it. Not mined, not guessed.
+
+### Three disclosures that had to go into drafts
+
+- **Xocket** wants 40 hours a week for six months. The draft raises his final-year exam window now rather than in month two.
+- **Beroe** is built on Alteryx, Power Query and Power BI for procurement spend analytics. He has none of those three. The draft says so plainly and offers the data-cleaning half he does have.
+- **AYE Finance** marks the stipend as estimated, not employer-stated. The draft asks to confirm it rather than assume Rs 25,000 is real.
+
+### New portal-only targets
+
+Agentra AI (AI/ML Intern, Gurugram, Rs 25,000-30,000, batch 2026-27, no email published), Enveu (Software Engineering Intern, Noida, Rs 25,000-30,000), Provana (address locked), and the insiderOne/Priberry cluster - 222 open Priberry roles, most remote in India at Rs 40,000-60,000, one Gurgaon software-testing role open to 31 Jan 2027, applications only through the insiderOne platform.
+
+## Fourteenth consecutive send block
+
+One `send_draft` attempt this pass, on SYplat Labs `r-7141734420286248808`, after Mployix, ZeroForg and WeLaunch. `rate_limited`. **Sends remain 39. Unsent queue is now 43 drafts.**
