@@ -327,3 +327,27 @@ That list is the honest answer to "50 more": roughly eighteen NCR and remote-Ind
 ## Eighth consecutive block
 
 `send_draft` on `r-156077419846038096` (Daloopa) failed with `rate_limited` at the start of pass 5. Three different drafts have now been tried across four turns. Confirmed sends: **39**. Queue: **25 written, none sent**.
+
+## The two "pending replies" were worth opening, and one changes the picture
+
+### BAAP Company offer letter, read in full for the first time (28 Dec 2026)
+
+Attachment "Abhishek Kumar Internship Offer letter.pdf", signed by BHAUSAHEB GHUGE, COO:
+
+- Position: **Python Intern**
+- Start: **1 January 2027**, Duration: **6 months**
+- Location: **Paregaon Kh, Tal-Sangamner, Dist Ahmednagar (MH) 422611**, the registered office
+- **No stipend amount appears anywhere in the letter**
+- Acceptance: return signed copy by **29 January EOD**; contact +91 7499564364
+
+Previous passes described this as an unanswered prize. It is not that simple. Sangamner is in rural Maharashtra, roughly 1,800-2,000 km from the candidate's base, and it is an on-site registered office, which collides with the standing rule excluding on-site roles outside Delhi NCR and ruling out relocation. The letter also leaves pay unstated, which this campaign's own standard treats as something to ask about before accepting.
+
+A reply draft (`r7878043614155455044`) now asks exactly two things - the monthly stipend, and whether the role can be remote or NCR-based - and says the signed copy will follow before the deadline once those are answered. The deadline is a month out, so asking costs nothing.
+
+### SkillInfyTech is a pay-to-apply operation - closed permanently
+
+Their 27 Dec reply is explicit: "the test registration fee is mandatory for all candidates, including final-year students, and there are no fee waivers or separate application routes... you must complete your registration using the standard link." The standing rule is never pay for anything, so this is not a qualifier awaiting an answer. It is a rejected employer and no reply is owed.
+
+## Ninth consecutive block
+
+`send_draft` on `r508654925283898861` (Steady Rabbit) returned `rate_limited`. Four different drafts attempted across five turns. Confirmed sends: **39**. Drafts held: **26** (25 applications + the BAAP reply).
