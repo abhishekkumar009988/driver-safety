@@ -536,3 +536,25 @@ New artifact `campaign/SEND_QUEUE.md`: all 45 drafts listed in send order, Tier 
 ## Sixteenth consecutive send block
 
 One attempt, Orchested AI `r6855759389557541146`. `rate_limited`. **Sends remain 39. Queue: 45 drafts.**
+
+## Pass 12 — Carrerlift prints the recipient, and two more applications
+
+**The channel that actually works is the one that names an address in page text.** Carrerlift detail pages carry a field reading `Apply by email ... to <address>`, and unlike HireDoor they do not premium-lock it. Trawling it re-surfaced eight roles already drafted (Babaclick, Alcovia, Karvo, Steady Rabbit, Wayam, Kovaan, Daloopa, SimViz) and one new one.
+
+**Cynapto Technologies, Remote - AI Intern, Rs 25,000/month, batch 2025-2028, `careers@cynapto.com`.** Draft `r4891041365853376692`. A UK- and India-based computer vision company with a no-code CV platform, so the draft leans on the CV half of his work - the Tesseract and ONNX extraction pipeline and the in-browser BlazeFace feature - and admits he has never trained a model from scratch or done the optimisation work a CV platform needs.
+
+**AMB AI Solutions, Remote - unsolicited, `contact@ambaisolution.com`.** Their careers page says: "No suitable role listed? Send a short note about what you've built to contact@ambaisolution.com." Every advertised seat is senior or ML-engineer level, so draft `r-3849052461184314032` is framed honestly as that note plus one question: do you take interns or juniors at all? It states plainly that he cannot meet the production-experience requirement on the RAG and agents seat. This is the only draft in the queue that applies to no advertised role, and it is deliberately filed as Tier 3 in the manifest so it is not confused with the others.
+
+### Rejected on inspection, with reasons
+
+- **Agentropic** (AI Forward Deployed Engineer Intern, Gurugram, Rs 30,000) - the strongest cultural fit encountered, IIT Bombay founders, explicitly "we don't care about your GPA or college", but the application **is a 2-3 minute video** and the address is hidden behind freehire's paywall. No draft: a video cannot be recorded by this agent, and the address cannot be guessed. This one is worth the user's own time - it is in the portal pack.
+- **Heizen** (SDE Intern, remote, Rs 40,000) - applications through a Google Form on heizen.work, no email.
+- **Interview Kickstart** Agentic AI Intern, remote, **Rs 75,000/month** - apply button only, no address.
+- **Domyn** AI Research Intern, remote, six months from January 2027 - appears only through JobLeads, address not published.
+- **Shramii** (Rs 10,000), **Audacieuse AI Innovations** (Rs 20,000), **FarAlpha** (Rs 20,000), **Revnzo**, **eBasics Noida** (Rs 25,000) - all route through email buttons on the aggregator with the address not exposed.
+- **White Collar Realty** AI and Agentic AI Interns, Gurugram - explicitly **unpaid**. Rejected under the no-unpaid rule despite being a genuine agentic AI role in NCR.
+- **Agoda** Software Engineer Intern 2027, Gurugram - registration closed 22 November 2026.
+
+## Seventeenth consecutive send block
+
+One attempt, AIQuest `r-6533859761279661873` - the best-fit draft in the queue. `rate_limited`. **Sends remain 39. Queue: 47 drafts.**
