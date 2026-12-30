@@ -2,13 +2,13 @@
 
 - Last execution timestamp: 2026-12-30 (UTC), session on branch `arena/4de635e2-driver-safety`
 - Total target: 300 successfully sent unique applications
-- Successfully sent (confirmed in Gmail Sent, PDF attached, verified): **6**
-- Remaining to target: **294**
-- Location split this session: Gurugram 3, Noida 1, Faridabad 1, Delhi 1, Greater Noida 0
+- Successfully sent (confirmed in Gmail Sent, PDF attached, verified): **12**
+- Remaining to target: **288**
+- Location split (cumulative): Gurugram 7, Noida 4, Faridabad 1, Delhi 1, Greater Noida 0
 
 ## Last processed company / message
-- Last processed company: Mobilotte Technologies (amisha@mobilotte.com)
-- Last successful Gmail message ID: `1a2c72052d1f3f0d` (Mobilotte, 2026-12-30 08:28 -0500)
+- Last processed company: GradRight Inc. (people@gradright.com)
+- Last successful Gmail message ID: `1a2c722afeecc966` (GradRight, 2026-12-30 08:42 -0500)
 - Message IDs this session:
   1. `1a2c71f7ea11a5f5` ZeroForg — hello@zeroforg.com — Forward Deployed Intern, Gurugram
   2. `1a2c71f968f535b3` Alcovia — sahil@alcovia.life — SDE Intern (+PPO), Gurugram
@@ -16,25 +16,32 @@
   4. `1a2c71fe3280a10e` Mango Analytics — Garima.Jha@mangoanalytics.ai — AI Engineer Backend, Noida
   5. `1a2c7203af98f505` AppCode Technologies — hr@appcodeindia.com — Python Developer, Faridabad
   6. `1a2c72052d1f3f0d` Mobilotte Technologies — amisha@mobilotte.com — SE Intern, New Delhi
+  7. `1a2c722297afbefd` Lights Out — sm@lightsout.global — Junior SDE, Gurugram
+  8. `1a2c7222b300ac0f` Drivn — Careers@drivn.co.in — Data Science Intern (+PPO), Gurugram
+  9. `1a2c72262cdfac8c` eBasics Services — hr@ebasicsglobal.com — Software Intern, Noida
+ 10. `1a2c722642ee3362` Medifyles — pallavi@medifyles.com — Software Development Intern, Noida
+ 11. `1a2c722ad3f6dfe8` Cloudstok Technologies — hr@cloudstok.com — AWS Cloud Intern (PPO), Noida
+ 12. `1a2c722afeecc966` GradRight Inc. — people@gradright.com — Data Analyst Intern, Gurugram
 
 ## Counters
-- Companies researched this session: 18
-- Recruitment emails discovered and verified this session: 11
-- Duplicate contacts skipped: 3 (sajjad@interstell.ai, careers@divyanetraai.com, careers@kailasacapital.in)
-- Roles excluded as ineligible: 9 (unpaid, below stipend floor, experienced-only, non-technical)
-- Verified pending (no email channel, portal/form only): 5 (Basepair, Onelogica, Avalon, Vutto, Pulse360)
+- Companies researched (cumulative): 31
+- Recruitment emails discovered and verified: 18
+- Duplicate contacts skipped: 5 (sajjad@interstell.ai, careers@divyanetraai.com, careers@kailasacapital.in, careers@getrova.ai, info@onified.ai)
+- Roles excluded as ineligible: 16 (unpaid, below stipend floor, experienced-only, non-technical)
+- Verified pending (no email channel, portal/form only): 9 (Basepair, Onelogica, Avalon, Vutto, Pulse360, Vegavid, OneShopAI, The Economic Times, Sowaka)
 - Public WhatsApp numbers recorded: 0 (none published on verified postings; no WhatsApp messages sent)
 - Failed sends: 0
 - Bounced emails: 0
 
 ## Last completed search / next search
-- Last completed search: HireDoor verified job index filtered by `q=python&location=Noida`, `q=software intern&location=Delhi`, `q=developer&location=Faridabad`, `q=python&location=Greater Noida`; plus Indeed Noida/Faridabad fresher listings and web search for "share your resume at" postings.
+- Last completed search: HireDoor pages reviewed so far — `q=python&location=Gurugram` (pages 1-2 of 3), `q=intern&location=Gurugram` (pages 1-2 of 3), `q=intern&location=Noida` (pages 1-2 of 2), `q=python&location=Noida` (page 1), `q=software intern&location=Delhi`, `q=developer&location=Faridabad`, `q=python&location=Greater Noida`.
 - Next searches queued:
-  1. HireDoor `q=python&location=Gurugram` pages 2-3 (43 verified jobs, only page 1 reviewed)
-  2. HireDoor `q=intern&location=Noida` and `q=full stack&location=Noida`
-  3. Greater Noida: company career pages of IT parks (Sector 62/63/128/135) with published HR emails; Internshala Greater Noida listings
+  1. HireDoor `q=intern&location=Gurugram` page 3 and `q=python&location=Gurugram` page 3
+  2. HireDoor `q=full stack&location=Noida`, `q=software developer&location=Delhi`, `q=java&location=Gurugram`
+  3. Greater Noida: company career pages of IT parks (Sector 62/63/128/135) publishing HR emails; Internshala Greater Noida listings
   4. Faridabad: Vocso Technologies, Gabson Infotech, Softsynth, Simran Software Solutions careers pages
   5. Delhi: Okhla / Nehru Place / Janakpuri SME software firms publishing HR emails
+  6. Unreviewed candidates with emails still to check: FreechargeBiz (SRE Intern, Gurugram), AceVector (AI & People Innovation Intern, Gurugram), Livekeeping (QA Intern, Noida), JLL (Tech & AI Automation Intern, Gurugram), Nected (Solution Engineer Intern, Gurugram), Dhanzo (Software Developer Intern, Gurugram), NIIT (Associate Software Engineer, Gurugram)
 
 ## Resume
 - Standard resume for every send: `campaign/resume/Abhishek_Kumar_BTech_CSE_2027_Resume.pdf`
