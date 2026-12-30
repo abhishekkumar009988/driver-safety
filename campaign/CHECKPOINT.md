@@ -351,3 +351,29 @@ Their 27 Dec reply is explicit: "the test registration fee is mandatory for all 
 ## Ninth consecutive block
 
 `send_draft` on `r508654925283898861` (Steady Rabbit) returned `rate_limited`. Four different drafts attempted across five turns. Confirmed sends: **39**. Drafts held: **26** (25 applications + the BAAP reply).
+
+## Corrections to earlier checkpoints
+
+### Even Cargo was never "untouched" - it is submitted and waiting on them
+
+Thread `1a2a2b38834b40b8` with Vidhi Chamoli (vidhi.chamoli@evencargo.in):
+
+- 23 Dec: assignment sent to the candidate; deadline confirmed as 24 Dec.
+- 24 Dec: **candidate submitted the assignment with a live demo at https://cool-vacherin-ead970.netlify.app/**
+- 28 Dec: candidate sent a follow-up asking whether they had opened the demo.
+
+So there is nothing outstanding on our side. Earlier passes listed this as an open assignment; that was wrong. The ball is with Even Cargo, and a second follow-up would be premature this soon after the 28 Dec one.
+
+### Shitashii is an analog hardware assignment, and the draft says so
+
+Thread `1a2c09c2b63479aa` from Sunita Mehta, `shitashii.innovations@gmail.com` (29 Dec):
+
+The assignment asks for a circuit layout for an EMG/ECG data acquisition front end, plus reasoning on how electrode parameters change the layout, how layout affects signal-to-noise ratio, and what changes when moving from Bluetooth to Wi-Fi. That is analog instrumentation design - in-amp selection, CMRR, electrode-skin impedance and motion artefact, driven-right-leg, anti-aliasing, ADC sizing.
+
+The candidate is a software engineer. A reply draft (`r404448994250745687`) acknowledges the mail as requested, names exactly why the three questions are outside his competence, declines to assemble a datasheet-shaped guess, and offers the software half he can actually do - a Python pipeline for ingest, filtering, beat/activation detection and an interface, with a live deployment. It also states that if the role truly needs analog design, he is not the right candidate.
+
+Two risk notes recorded: the sender uses a personal Gmail address rather than a company domain, and the assignment asked for a best-possible solution within 24 hours of 29 Dec, a window that has now lapsed. Both are reasons not to hand over substantial unpaid work blind.
+
+## Tenth consecutive block
+
+`send_draft` on `r7878043614155455044` (the BAAP clarification reply) returned `rate_limited`. Five different drafts have now been attempted across six turns. Confirmed sends: **39**. Drafts held: **27** (25 applications, the BAAP reply, the Shitashii reply).
