@@ -43,9 +43,16 @@ Plus one non-application reply sent in an existing thread: Zaystack (Gurugram, R
 
 ## Live recruiter threads (candidate action required)
 
-- **Zaystack — tarunmalik@zaystack.com:** "working on hands-on coding test, will share as next step". Acknowledgement sent 30 Dec.
-- **Even Cargo — vidhi.chamoli@evencargo.in:** "Software Developer Assignment.pdf" (attached again 23 Dec) asking for completion "at the earliest". Assignment itself is not done — only the candidate can complete it; no reply sent from this campaign.
-- Other inbound replies in the mailbox: kratya.ai, systemsindiatech.com, adzhubmedia.com, drema.in, plus a gmail recruiter (Ayush Saxena) and an Internshala assignment reminder (Honhr).
+**OFFER IN HAND - 28 Dec 2026:** The BAAP Company (BAAP Services Private Limited), `hr@baapcompany.com`, message `1a2bcba0b4250a5b`: *"We are pleased to offer you the position of Python Intern... Please find attached your Internship Offer Letter."* A PDF offer letter is attached and **no acceptance or acknowledgement has been sent**. That acceptance is the candidate's decision; nothing was sent on his behalf.
+
+- **SkillInfyTech — hr@skillinfytech.com** (`1a2b779c68ba3faa`): "Registration Details – SkillInfyTech Qualifier Test" — test registration live, presumably time-boxed.
+- **Shitashii Innovations — shitashii.innovations@gmail.com** (`1a2c09c2b63479aa`): "Assignment for internship position", 29 Dec.
+- **Even Cargo — vidhi.chamoli@evencargo.in**: "Software Developer Assignment.pdf" resent 23 Dec, completion wanted "at the earliest". Still not done.
+- **Robo Bionics — hr@robobionics.in** (`1a2c0883eccbdc10`): after passing initial screening they clarified the work is *"entirely academic, with operational days limited to only 3-4 days a month"* - not a substantive internship.
+- **Zaystack — tarunmalik@zaystack.com**: coding test to be shared; acknowledgement sent 30 Dec (`1a2c72520facf665`).
+- **Other inbound replies awaiting response**: instrek.com (AI/ML computer vision intern), fracaso.in (AI/ML Industry 4.0), e2msolutions.com, webtunix.com, androtechbuddy.com, thome.co.in, keshavaeliteprojects.in, nspl.co.in (Amritsar), aurigait.com, decimeshi.com (QA), smartlandlord.de (remote SDE), kratya.ai, systemsindiatech.com, adzhubmedia.com, drema.in, plus a `ta@ets.org` auto-reply for a Global Data Analytics internship.
+
+**Implication:** the bottleneck is no longer outbound volume, it is unanswered threads and unsubmitted assignments.
 
 ## Duplicates — never resend
 
