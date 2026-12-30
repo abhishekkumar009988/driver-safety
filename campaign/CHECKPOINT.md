@@ -9,8 +9,8 @@
 
 | Metric | Value |
 |---|---|
-| Confirmed sends (Gmail Sent, PDF attached) | **36** |
-| Remaining to 300 | **264** |
+| Confirmed sends (Gmail Sent, PDF attached) | **39** |
+| Remaining to 300 | **261** |
 | Gurugram / Gurgaon | 9 |
 | Noida | 7 |
 | Faridabad | 2 |
@@ -127,3 +127,11 @@ Duplicates confirmed and never to resend: MTAP `recruitment@mtap.in` (sent twice
 Rejected on pay/eligibility this pass: WebCoir (Rs 8-12k), Innowrap QA (Rs 10k), ID Tech QA (Rs 15k), PineQ Lab (Java, 2023-26 batch), AstroTalk (1-3 yrs), Skylar (MCA 2026), TGH (2023-26), Softmason (Rs 2.8-3.2 LPA), BlackBull (Flutter, no Flutter experience).
 
 **Two channels that would add volume but are NOT email applications** (candidate decision): off-campus drives and portal applications - e.g. HCLTech AMP 2027 Graduate Engineer Trainee at freshers.hcltech.com (70% throughout or 65% for Lucknow/Nagpur/Vijayawada/Madurai), Sequretek Noida Python/AI-ML intern Rs 34k via myinternships.in, Gramener Noida AI/ML intern Rs 26k, RoadVision AI Delhi NCR (Google Form), Square Yards Gurugram QA intern.
+
+## New address source: job channels on Telegram - 30 Dec 2026
+
+`t.me/s/AiIndiaJobs` and similar public channels print the employer's own application address in the post text (not a portal link). This is now the best remaining source of sendable addresses. Emails harvested this way and actioned: `latika.dhingra@pwc.com` (PwC Gurugram, Python 0-2 yrs), `info@datablueslabs.com` (remote AI/ML intern), `career@ainventionstech.com` (remote AI engineer).
+
+**Draft left unsent:** `contact@mployix.com` (Mployix, AI/ML Engineer, remote, 0-3 yrs, recent grads encouraged) - the Gmail draft id is `r5884910135263102610`; the send hit Gmail's rate limit, so it must be sent (or discarded) at the start of the next pass.
+
+**Rejected from the same source:** `hr@aiindia.ai` (Pune on-site, Rs 5-10k), `Mohit.Kumar@Ksolves.com` (SAP-ABAP trainee, out of role scope), `neha.pandey@bluethinkinc.com` (stale May 2025 walk-in, PHP), `arushi.s@frigga.cloud` (DevOps intern, out of scope), `shubhangi@questhiring.com` (2024/2025 passouts only), `astha@questhiring.com` (4-6 yrs), `kashish@code1.dev` (3-7 yrs), `info@cfmsolutions.in` / `naman@matrixbuz.in` / `betina.sabu@fugetroncorp.com` (on-site outside NCR).
