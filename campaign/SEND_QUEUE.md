@@ -2,7 +2,7 @@
 
 **Status: none of these have been sent.** Gmail `send_draft` has returned `rate_limited` on 16 consecutive turns, across 11 different drafts. The drafts are complete: addressed to one recipient each, resume PDF attached, subject line set, gaps disclosed in the body. They will not send until the account-level block clears.
 
-**How to clear this yourself:** open `abhishekkumar0052001@gmail.com` → Drafts. Every row below is a real draft. Open it, check the address, press Send. 47 drafts, roughly 47 clicks.
+**How to clear this yourself:** open `abhishekkumar0052001@gmail.com` → Drafts. Every row below is a real draft. Open it, check the address, press Send. 48 drafts, roughly 48 clicks.
 
 Ordered by fit. Tier 1 first.
 
@@ -28,6 +28,7 @@ Ordered by fit. Tier 1 first.
 | 14 | **Steady Rabbit** | AI Engineer Intern | Remote | ₹20–30,000 | `r508654925283898861` |
 | 15 | **Multiplyy** | Software Intern | Remote | Deadline 10 Jan 2027 | `r-3040366913024162278` |
 | 16 | **Cynapto Technologies** | AI Intern (CV, Python backend) | Remote | ₹25,000 | `r4891041365853376692` |
+| 17 | **Vianaar Homes** | Intern, AI Forward Deployed Engineer | Delhi, Okhla Ph 3, 5 days on-site | Disputed: ₹30,000 or ₹10–12,000 — asked | `r9202004185757280206` |
 
 ## Tier 2 — solid, slightly weaker fit or thinner pay
 
@@ -82,7 +83,7 @@ Ordered by fit. Tier 1 first.
 
 ## What happens if the block clears
 
-At one send per turn, 47 drafts take 47 turns. If the limit lifts entirely, the Tier 1 fifteen go first, in order.
+At one send per turn, 48 drafts take 48 turns. If the limit lifts entirely, the Tier 1 fifteen go first, in order.
 
 ## The three drafts with the most honest caveats
 

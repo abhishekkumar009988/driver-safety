@@ -558,3 +558,20 @@ One attempt, Orchested AI `r6855759389557541146`. `rate_limited`. **Sends remain
 ## Seventeenth consecutive send block
 
 One attempt, AIQuest `r-6533859761279661873` - the best-fit draft in the queue. `rate_limited`. **Sends remain 39. Queue: 47 drafts.**
+
+## Pass 13 — Vianaar, and the first stipend contradiction
+
+**Vianaar Homes, Delhi (Okhla Phase 3) - Intern, AI Forward Deployed Engineer, `aditi.srivastava@vianaar.com`.** Address found in the recruiter's own LinkedIn post, which also states the two conditions that matter: **five days a week, work from office**, and "if you are looking for a remote opportunity, please don't bother". The draft says plainly that he will relocate to Delhi for a five-day office role and is not asking for remote. Draft `r9202004185757280206`.
+
+**The stipend is the first genuine contradiction between sources in this campaign.** HireDoor shows Rs 30,000 a month; an SDE-internship tracker shows Rs 10,000-12,000 for the same role. Both cannot be right. The draft asks which it is and says outright that he does not need the higher number to be true, only accurate - which is the correct posture when the employer has published neither consistently. Do not record this role as a Rs 30,000 opportunity until Vianaar answers.
+
+### Rejected this pass
+
+- **Bravens** "Backend & Agent Engineer, AI/Agentic Automation" remote Rs 35,000-60,000 - the underlying post is a US contract role asking **3-8 years** of experience and W2 authorisation. Not a fresher door.
+- **MYCPE ONE** AI Intern, Rs 20,000, `takshma.shah@my-cpe.com` - Ahmedabad on-site, fails the location rule. Address recorded here in case that changes.
+- **MacroEdtech** agentic AI research intern - the employer's own page says the internship is **unpaid**, one hour a day. Rejected.
+- **Deployment Inc** (Gurugram, Forward Deployed Engineer, Rs 15-30 LPA) and **Abacus.AI** (remote, Rs 25-50 LPA, open to 2024-2027) - both full-time roles rather than internships. Abacus.AI is worth a closer look next pass since it names the 2027 batch.
+
+## Eighteenth consecutive send block
+
+One attempt, Cynapto `r4891041365853376692`. `rate_limited`. **Sends remain 39. Queue: 48 drafts.**
