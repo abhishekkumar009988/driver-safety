@@ -272,3 +272,36 @@ Everything else was thin this pass. Polymath AI, Noise, Apna Mart, eBasics - all
 ## Honest read on the 50 target
 
 Across three passes the email channel has produced 19 total drafts (13 before this turn's two, plus 6 from earlier turns) and zero sends, because Gmail refuses every send. Address discovery is still yielding roughly 2-3 new usable addresses per pass, and every pass now costs several searches that return portal-only listings. At this rate 50 more *verified email applications* is roughly 12-15 further passes. The accelerator remains portal applications (Polymath AI, Noise, Apna Mart, Thales, C-DOT, GoKwik, JLL, ixigo, Wattmonk, careersat.tech's 98 roles), which need the candidate's approval and are not email.
+
+## Pass 4 - queue now 24 drafts
+
+Five more, all from Carrerlift pages:
+
+| # | Draft ID | To | Company / role | Location / pay |
+|---|---|---|---|---|
+| 20 | `r508654925283898861` | prachi.sharma@steady-rabbit.com | Steady Rabbit - AI Engineer Intern (Python, LLM APIs, RAG, FastAPI) | Remote, Rs 25,000/mo, 2026-2028 |
+| 21 | `r-156077419846038096` | careers.india@daloopa.com | Daloopa - Software Engineering Intern (+PPO, Python/TS/React/SQL, tests, code review) | Remote, Rs 30,000/mo, **2026 + 2027 batch** |
+| 22 | `r4717845659576771396` | hiring@feedingindia.org | Feeding India (Eternal Foundation / Zomato) - SDE Intern | **Gurugram**, competitive (sibling listing shows Rs 35-40k) |
+| 23 | `r-5626791407523971273` | tech@wayam.ai | Wayam AI - AI Engineering Intern (+PPO) | Remote, Rs 20-30k, 2026-2028 |
+| 24 | `r527916949336388805` | friends@heykarvo.com | Karvo - AI Engineering Intern (+PPO, AI agents, eval frameworks) | Remote, Rs 25,000/mo, 2026-2028 |
+
+Notes on honesty in these:
+- Steady Rabbit and Daloopa are the best fits of the five. Both drafts concede no LLM API integration in production and no RAG, and lean on the OCR validation work as the real evidence of engineering judgement. Daloopa explicitly wants final-year students and names 2027, which is rare.
+- Wayam AI requires a 2-3 minute intro video and a portfolio of shipped agents/RAG/fine-tuned models. The draft says the video was deliberately not recorded because the portfolio would not support the claims a video invites.
+- Karvo asks applicants to describe an AI agent they wish existed. The answer given is a genuine extension of the candidate's OCR work, not an invented achievement: a document agent that shows the crop and confidence behind every extracted field and escalates on ambiguity.
+- Feeding India is NCR on-site and takes any batch. Stipend is "competitive" without a number; the draft does not claim one.
+
+## Rejected this pass
+
+- **Nablon AI** (Bengaluru on-site), **VRT Management Group** (Hyderabad), **ATRISI** (Bengaluru) - right roles, wrong cities, no relocation.
+- **Limitless Security and Facility Management** (Gurgaon MERN intern, Rs 25-30k) - the published address is `hr.ops@bluechipfinance.co`, a different company domain from the employer named in the listing. That mismatch is unexplained, so the address was not used.
+- **Stage X Space** (`nikitha@stage-x.space`, AI/LLM Engineer, 0-1 yr) - posting states neither location nor compensation, so it cannot be confirmed as NCR or remote.
+- **EY** (Chennai), **Kovaan** and **Alcovia** and **BuiltbyGSV** and **Grae AI** and **Babaclick** - already drafted in earlier passes, not duplicated.
+
+## Seventh block, and it is not draft-specific
+
+`send_draft` was tried this pass on `r-210941769886900768` (Grae AI) rather than the queue head, to test whether the block was tied to one draft. Same `rate_limited`. It is account or connector level, not per-message. Confirmed sends remain **39**; the queue is **24 drafts, none sent**.
+
+## Yield per pass is holding
+
+Pass 1: 7 addresses. Pass 2: 3. Pass 3: 3. Pass 4: 5. All from two aggregators that print employer addresses in public page text (HireDoor "Mail to", Carrerlift "Applying for ... to ..."). Carrerlift is the more productive of the two and also lists batch years, so 2027-eligible roles can be filtered on sight.
