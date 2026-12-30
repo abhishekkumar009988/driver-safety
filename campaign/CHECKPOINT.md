@@ -305,3 +305,25 @@ Notes on honesty in these:
 ## Yield per pass is holding
 
 Pass 1: 7 addresses. Pass 2: 3. Pass 3: 3. Pass 4: 5. All from two aggregators that print employer addresses in public page text (HireDoor "Mail to", Carrerlift "Applying for ... to ..."). Carrerlift is the more productive of the two and also lists batch years, so 2027-eligible roles can be filtered on sight.
+
+## Pass 5 - queue 25, and the Carrerlift vein is thinning
+
+| # | Draft ID | To | Company / role | Location / pay |
+|---|---|---|---|---|
+| 25 | `r-3040366913024162278` | join@multiplyy.co.in | Multiplyy - Software Intern | Remote, Rs 10,000/mo, 2026-2028 |
+
+The draft states the stipend is below what the candidate's other applications pay and asks whether there is room to discuss it, rather than silently accepting or silently rejecting.
+
+### Yield fell off a cliff this pass
+Three searches produced **one** usable address (Multiplyy). Passes 1-4 produced 7, 3, 3 and 5. The reason is visible in the results: the Carrerlift inventory for this profile is now mostly
+- Bengaluru on-site (AI2SEE Rs 30-50k, Nablon AI, Isomorph AI, Vegam, Zycus, FOXO, Fast Code AI, SVTek, SwiftB2B), or
+- role types the candidate cannot honestly claim: Master's degree required (Isomorph), 2+ years professional (AYE Finance full-stack, Sunday 3+ years), or
+- internship listings whose own page carries no email because the application is a form (RoadVision AI's only intern postings are Internshala; Google FDE intern is a careers-portal role).
+
+Listings seen but NOT usable because no address is published anywhere: Kosha (Gurugram/Remote Rs 30,000), Vianaar Homes (Delhi Rs 30,000), Gravity (Bengaluru/Remote Rs 30-40k), Gain (Mumbai/remote Rs 25k), Avaloka.ai (remote, full-time only), MAYA AI, EPYC, Heizen (Rs 40k), Beastlife (Gurugram Rs 30k), AYE Finance intern (Gurgaon Rs 25k), Real Time Data Services (Gurugram Rs 30k), Coy (Gurugram Rs 25-40k), GetWork (Gurugram Rs 20-30k), Pine Labs (Noida Rs 25k), Nickelfox (Noida Rs 25-30k), Triostack (Noida), WeboApp (Panchkula/Noida), RoadVision AI (Delhi NCR/Remote Rs 25k).
+
+That list is the honest answer to "50 more": roughly eighteen NCR and remote-India internships paying Rs 25-40k are live right now, open to 2027, and **not reachable by email at all**.
+
+## Eighth consecutive block
+
+`send_draft` on `r-156077419846038096` (Daloopa) failed with `rate_limited` at the start of pass 5. Three different drafts have now been tried across four turns. Confirmed sends: **39**. Queue: **25 written, none sent**.
