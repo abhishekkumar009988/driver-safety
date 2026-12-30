@@ -427,3 +427,31 @@ Portal-only targets added to the pack this pass: Bodhan AI Agentic AI Engineer I
 ## Twelfth consecutive send block
 
 `send_draft` attempted on Mployix `r5884910135263102610` (queue head) and then on ZeroForg `r74196569651143489`. Both `rate_limited`. Confirmed sends remain **39**.
+
+## Pass 8 — the address well is nearly dry, and here is the measurement
+
+Kept mining HireDoor and Carrerlift after Pass 7. Twenty further page fetches produced **one** usable new address (BloomSocial AI, `dipanjan@bloomsocial.ai`, Founder's Office, remote, Rs 25,000-40,000, batch 2024-2027, draft `r-7860741047876005118`). Six drafts total across Passes 7 and 8.
+
+Why the yield collapsed, concretely:
+
+- **Unstop has swallowed the intern market.** InLighnX, Sclaria, Zenotalent, ExtraCompass, GoAified, Wikasta, SkillMe, Codeatrix, CEDAT NEXUS, Sklaria and Bodhan AI all route to `unstop.com`. Those are portal applications, and Unstop listings routinely carry no employer address at all.
+- **Google Forms** now covers a large slice: Vutto, Astrotalk, Bodhan's form, ThekeYaar, several Bodhan AI roles.
+- **Wellfound** covers another slice: Synq AI, MikeLegal, Metaworkers.ai, WafyNet, Leading Bird.
+- **Carrerlift's HR contact database is premium-gated and gives LinkedIn profiles, not email addresses.** 1,837 recruiter contacts, 6 visible free. LinkedIn profile links are not addresses and cannot be used for email applications, so that route is closed for this campaign.
+- **HireDoor locks some addresses behind its own Rs 99 tier** (Sowaka, dubdub, Echopad AI). Echopad even publishes the required subject line (`Application - Founder's Office Intern - [Your Name]`) and then hides the address.
+
+### Honest arithmetic
+
+Across Passes 7 and 8: roughly **34 page fetches for 6 addresses**. The three most recent posting pages were the productive ones; anything older than about two days is almost entirely Unstop-scraped. At this rate fifty more email sends would need several hundred fetches and would still probably fall short, because the addresses genuinely are not published on these boards.
+
+What *is* plentiful: paid, remote, 2027-eligible work behind a form. That is the portal column, and it keeps growing every time I look. It is not the email column, and no amount of searching turns one into the other.
+
+### New portal targets logged this pass
+
+GoAified (Delhi, Rs 10,000-30,000, agent work, best fit), InLighnX Global (remote, Rs 18,000-26,000, LangGraph/CrewAI/n8n agent automation, fresher), Bodhan AI (remote, Rs 30,000), Wikasta (remote, Rs 8-13.6 LPA, Python + AI-assisted development), Sclaria (remote, Rs 22,000, data analyst), Zenotalent (remote, Rs 25,000 Python / Rs 35,000 analytics), Astrotalk (Noida, Rs 25,000, Founder's Office analytics), Synq AI (Gurugram, Rs 25,000-30,000, Founder's Office, starts January 2027), Vutto (Gurugram, Rs 30,000), Livekeeping .NET (Noida, Rs 4-7 LPA).
+
+Portal-only totals now sit well past twenty. None of them counts as an email application and none is reported as one.
+
+## Thirteenth consecutive send block
+
+`send_draft` attempted this pass on WeLaunch `r6945592734070141274`, after Mployix and ZeroForg in the previous pass. All `rate_limited`. **Confirmed sends remain 39. Unsent queue is 33 drafts.**
