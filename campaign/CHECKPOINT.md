@@ -164,3 +164,46 @@ I had been rejecting internships under Rs 20,000/month as "under the candidate's
 The live address pool for this profile (2027 fresher, software/AI, NCR or remote-India, employer email actually published, posting not stale) is producing **1-3 new usable addresses per discovery pass** across HireDoor, Shine, Glassdoor/Indeed snippets, Telegram job channels, beBee, freehire, careersat.tech and Internshala. There is no configuration of searching that yields 50 in a session. What exists now: **6 fully written drafts queued** and **39 confirmed sends**. Filling a 50-draft request would require either constructing addresses (forbidden - bounces and spam complaints damage the sending domain) or emailing stale and off-scope postings (wastes the candidate's credibility with recruiters who may see him again).
 
 The real remaining volume is in **portal applications**: careersat.tech lists 98 open 2027-batch roles and HireDoor's NCR pool includes Thales Noida (Rs 40k), GoKwik Gurugram, JLL Gurugram, OakNorth Gurugram Gen-AI intern, Lummus Gurugram, Vara 5 Delhi, SixSense, Interview Kickstart, FinBox, plus HCLTech AMP 2027, Sequretek Noida (Rs 34k) and Gramener Noida (Rs 26k). Every one of those is a form, not an address.
+
+## Discovery channel that actually works: HireDoor job pages
+
+HireDoor's public job pages print `How to apply  Mail to <address>` in the page body, outside the ₹99 premium gate. A site-scoped search (`hiredoor.in internship "How to apply" "Mail to" ...`) returns many of these pages at once, each with a real employer address plus stipend, batch and work mode. This is the highest-yield address channel found so far - seven usable addresses in a single pass, versus one to three per pass from Telegram or general search. General web search is close to worthless for this (results are 2022-2023 Scribd and Google Groups dumps with addresses redacted as `[Link]`).
+
+## Queue as of this pass - 13 drafts, none sent
+
+| # | Draft ID | To | Company / role | Location |
+|---|---|---|---|---|
+| 1 | `r5884910135263102610` | contact@mployix.com | Mployix - AI/ML Engineer | Remote |
+| 2 | `r-8076227681036302850` | preeti.chamoli@quicksuntech.com | QuickSun - AI Engineer | Gurugram |
+| 3 | `r-6303882260386082267` | careers@qorbit.in | Qorbit - AI Engineer Associate | Indore/Hyderabad |
+| 4 | `r-7985256398478659577` | hr@dreamsol.biz | DreamSol - Full Stack (React/Spring Boot) | - |
+| 5 | `r2427706735108531070` | info@akshoraailabs.com | Akshora AI Labs - Full-Stack Intern | Noida/remote |
+| 6 | `r-2094003773410232528` | ravi@vedicsanskaar.com | Vedic Sanskaar - Tech Intern | Gurugram |
+| 7 | `r-8107764439701820023` | careers@i3digitalhealth.com | i3 Digital Health - Applied AI Intern (2026-28 batch, Jan 2027 start) | Remote |
+| 8 | `r6864244997886456701` | preety@innovationalofficesolution.com | Innovational Office Solution - GenAI Engineer (3-5 yrs, gap disclosed) | Remote |
+| 9 | `r-952473095348648275` | pradip@kovaan.com | Kovaan - SWE Intern AI & Full-Stack, Rs 25k | Remote |
+| 10 | `r-1165476152993111067` | havila.kayithi@digitalbackoffice.co.uk | Digital Back Office - SWE Intern, Rs 20k, **2027 batch only** | Remote |
+| 11 | `r9006173575651707957` | amol@tlregtech.com | TeamLease RegTech - AI/ML Intern, Rs 20k | Remote |
+| 12 | `r-5845057180093344800` | jan.basha@mordorintelligence.com | Mordor Intelligence - Full Stack Intern, Rs 30k | Remote |
+| 13 | `r-9216139054499453662` | shayar.choksi.seil@siemens-energy.com | Siemens Energy - SWE Intern, Rs 40k (asked for Gurgaon) | Gurgaon/Vadodara |
+
+Drafts 7-13 were written this pass. Each carries a listing-specific gap disclosure: no RAG/LLM-eval harness (i3, TeamLease), no LangChain/AutoGen (TeamLease), no agentic orchestration or Next.js/GraphQL (Kovaan), Java/C++ at coursework level (Digital Back Office), no Express/MongoDB/Redis and no AWS deploy (Mordor), no C#/.NET (Siemens).
+
+## Rejected this pass (with reason)
+
+- `hr@starlingelevate.com` - Python/GenAI Dev 0-2 yrs but **Jaipur on-site** (outside NCR, no relocation)
+- `careers@unicoconnect.com` - Mumbai hybrid, batch 2021-2024
+- `Shrey.Goyal1@in.ey.com` - EY full-stack intern but **Chennai on-site**
+- `manasa.kamarthi@flamapp.com` - Flam AI Intern, **Bengaluru on-site**
+- `atuls@digipeddle.in` - Pune on-site
+- `asamant@krmsystem.com` - Mumbai WFO, 2-5 yrs
+- `diksha.pandey@genmills.com` - General Mills ML Engineer II, 6+ yrs
+- `career@nexuslinkservices.com` / `mahima@anrisolutions.com` / `nikita.saxena@anrisolutions.com` / `rishikab@novotreeminds.com` - location not established from the posting, so cannot confirm NCR or remote
+- `Poojaw@futurismtechnologies.com` - explicitly unpaid for the first 3 months
+- `info@clcoding.com` - internship term stated but pay and location unstated
+- `SG.Recruiter@unisonconsulting.com.sg` - Singapore
+- `hr@aiindia.ai` (Pune, Rs 5-10k), `reachus@gravitinfosystems.com` (Gwalior only) - already rejected earlier, still rejected
+
+## Fourth consecutive rate-limit block
+
+`send_draft` was attempted twice in the 30 Dec pass on draft 1 (`r5884910135263102610`), once at the start and once after the seven new drafts were written. Both returned `rate_limited`: "Both Gmail send tools are blocked for the rest of this reply." Confirmed sends therefore stay at **39**. `create_draft` continues to work, which is why the queue grew from 6 to 13 while the send count did not move.
