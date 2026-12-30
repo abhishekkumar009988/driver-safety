@@ -1,64 +1,78 @@
-# Checkpoint — Delhi NCR 300 Application Campaign
+# Campaign Checkpoint — Delhi NCR 300 applications
 
-- Last execution timestamp: 2026-12-30 (UTC), session on branch `arena/4de635e2-driver-safety`
-- Total target: 300 successfully sent unique applications
-- Successfully sent (confirmed in Gmail Sent, PDF attached, verified): **12**
-- Remaining to target: **288**
-- Location split (cumulative): Gurugram 6, Noida 4, Faridabad 1, Delhi 1, Greater Noida 0
-
-## Last processed company / message
-- Last processed company: GradRight Inc. (people@gradright.com)
-- Last successful Gmail message ID: `1a2c722afeecc966` (GradRight, 2026-12-30 08:42 -0500)
-- Message IDs this session:
-  1. `1a2c71f7ea11a5f5` ZeroForg — hello@zeroforg.com — Forward Deployed Intern, Gurugram
-  2. `1a2c71f968f535b3` Alcovia — sahil@alcovia.life — SDE Intern (+PPO), Gurugram
-  3. `1a2c71f988958645` ixigo — Asmita.pant@travenues.com — AI Intern, Gurugram
-  4. `1a2c71fe3280a10e` Mango Analytics — Garima.Jha@mangoanalytics.ai — AI Engineer Backend, Noida
-  5. `1a2c7203af98f505` AppCode Technologies — hr@appcodeindia.com — Python Developer, Faridabad
-  6. `1a2c72052d1f3f0d` Mobilotte Technologies — amisha@mobilotte.com — SE Intern, New Delhi
-  7. `1a2c722297afbefd` Lights Out — sm@lightsout.global — Junior SDE, Gurugram
-  8. `1a2c7222b300ac0f` Drivn — Careers@drivn.co.in — Data Science Intern (+PPO), Gurugram
-  9. `1a2c72262cdfac8c` eBasics Services — hr@ebasicsglobal.com — Software Intern, Noida
- 10. `1a2c722642ee3362` Medifyles — pallavi@medifyles.com — Software Development Intern, Noida
- 11. `1a2c722ad3f6dfe8` Cloudstok Technologies — hr@cloudstok.com — AWS Cloud Intern (PPO), Noida
- 12. `1a2c722afeecc966` GradRight Inc. — people@gradright.com — Data Analyst Intern, Gurugram
+**Last updated:** 2026-12-30 (UTC)
+**Branch:** `arena/4de635e2-driver-safety`
+**Candidate:** Abhishek Kumar — B.Tech CSE, I.K. Gujral Punjab Technical University, Amritsar Campus, 2027 batch
+**Tracker:** `Delhi_NCR_300_Job_Applications.xlsx`
 
 ## Counters
-- Companies researched (cumulative): 31
-- Recruitment emails discovered and verified: 18
-- Duplicate contacts skipped: 5 (sajjad@interstell.ai, careers@divyanetraai.com, careers@kailasacapital.in, careers@getrova.ai, info@onified.ai)
-- Roles excluded as ineligible: 16 (unpaid, below stipend floor, experienced-only, non-technical)
-- Verified pending (no email channel, portal/form only): 9 (Basepair, Onelogica, Avalon, Vutto, Pulse360, Vegavid, OneShopAI, The Economic Times, Sowaka)
-- Public WhatsApp numbers recorded: 0 (none published on verified postings; no WhatsApp messages sent)
-- Failed sends: 0
-- Bounced emails: 0
 
-## Last completed search / next search
-- Last completed search: HireDoor pages reviewed so far — `q=python&location=Gurugram` (pages 1-2 of 3), `q=intern&location=Gurugram` (pages 1-2 of 3), `q=intern&location=Noida` (pages 1-2 of 2), `q=python&location=Noida` (page 1), `q=software intern&location=Delhi`, `q=developer&location=Faridabad`, `q=python&location=Greater Noida`.
-- Next searches queued:
-  1. HireDoor `q=intern&location=Gurugram` page 3 and `q=python&location=Gurugram` page 3
-  2. HireDoor `q=full stack&location=Noida`, `q=software developer&location=Delhi`, `q=java&location=Gurugram`
-  3. Greater Noida: company career pages of IT parks (Sector 62/63/128/135) publishing HR emails; Internshala Greater Noida listings
-  4. Faridabad: Vocso Technologies, Gabson Infotech, Softsynth, Simran Software Solutions careers pages
-  5. Delhi: Okhla / Nehru Place / Janakpuri SME software firms publishing HR emails
-  6. Unreviewed candidates with emails still to check: FreechargeBiz (SRE Intern, Gurugram), AceVector (AI & People Innovation Intern, Gurugram), Livekeeping (QA Intern, Noida), JLL (Tech & AI Automation Intern, Gurugram), Nected (Solution Engineer Intern, Gurugram), Dhanzo (Software Developer Intern, Gurugram), NIIT (Associate Software Engineer, Gurugram)
+| Metric | Value |
+|---|---|
+| Confirmed sends (Gmail Sent, PDF attached) | **13** |
+| Remaining to 300 | **287** |
+| Gurugram / Gurgaon | 6 |
+| Noida | 4 |
+| Faridabad | 1 |
+| Delhi / New Delhi | 1 |
+| Greater Noida | 1 |
 
-## Resume
-- Standard resume for every send: `campaign/resume/Abhishek_Kumar_BTech_CSE_2027_Resume.pdf`
-  (1 page, 134,115 bytes). Contents read and verified: Amritsar address, +91 7837583953,
-  abhishekkumar0052001@gmail.com, github.com/abhishekkumar009988,
-  linkedin.com/in/abhishek-kumar-59795b3b3, CGPA 7.2/10, 5 projects, 6-week IoT industrial training
-  at The IoT Academy (Noida, Jun 2025).
+## Confirmed sends (message IDs)
 
-## Dedup state
-- Per-address Gmail Sent check (`in:sent to:<address>`) is run before every send — this is the authoritative gate.
-- Batch crawl of Sent-with-attachment history: 6 pages captured (240 rows) into `campaign/data/sent_emails_p1..p6.txt`.
-  The Sent index is larger than 201 messages, so the crawl is **not exhaustive**; never rely on it alone.
-- Do not resend to: sajjad@interstell.ai, careers@divyanetraai.com, careers@kailasacapital.in (contacted before this session).
+| # | Company | Role | Location | Email | Gmail message ID |
+|---|---|---|---|---|---|
+| 1 | ZeroForg | — | Gurugram | hello@zeroforg.com | `1a2c71f7ea11a5f5` |
+| 2 | Alcovia | — | Gurugram | sahil@alcovia.life | `1a2c71f968f535b3` |
+| 3 | ixigo | — | Gurugram | Asmita.pant@travenues.com | `1a2c71f988958645` |
+| 4 | Mango Analytics | — | Noida | Garima.Jha@mangoanalytics.ai | `1a2c71fe3280a10e` |
+| 5 | AppCode Technologies | — | Faridabad | hr@appcodeindia.com | `1a2c7203af98f505` |
+| 6 | Mobilotte | — | New Delhi | amisha@mobilotte.com | `1a2c72052d1f3f0d` |
+| 7 | Lights Out | Junior SDE (₹40k) | Gurugram | sm@lightsout.global | `1a2c722297afbefd` |
+| 8 | Drivn | Data Science Intern (₹30–35k) | Gurugram | Careers@drivn.co.in | `1a2c7222b300ac0f` |
+| 9 | eBasics Services | Software Intern (₹25k) | Noida | hr@ebasicsglobal.com | `1a2c72262cdfac8c` |
+| 10 | Medifyles | SW Dev Intern (₹20–25k) | Noida | pallavi@medifyles.com | `1a2c722642ee3362` |
+| 11 | Cloudstok | AWS Cloud Intern + PPO (₹20–25k) | Noida | hr@cloudstok.com | `1a2c722ad3f6dfe8` |
+| 12 | GradRight | Data Analyst Intern (₹25k) | Gurugram | people@gradright.com | `1a2c722afeecc966` |
+| 13 | VAAU Technosoft | Full-Stack Dev Intern / Fresher (up to ₹2L p.a.) | Greater Noida | hr@vaautech.com | `1a2c724b1cba0d9d` |
 
-## Known blockers / notes
-- HireDoor detail pages are the highest-yield verified email source found so far, but roughly a third of
-  listings are portal-only (no email), and many are outside the five target cities.
-- Greater Noida has very thin email-channel fresher supply; needs company-career-page research.
-- Mango Analytics posting states a certified AI course is mandatory; the sent email discloses that the
-  candidate's AI work is project-based and offers to complete a recommended certification.
+Plus one non-application reply sent in an existing thread: Zaystack (Gurugram, Robotics & Physical AI Intern) — message `1a2c72520facf665`, confirming readiness for their upcoming hands-on coding test.
+
+## Live recruiter threads (candidate action required)
+
+- **Zaystack — tarunmalik@zaystack.com:** "working on hands-on coding test, will share as next step". Acknowledgement sent 30 Dec.
+- **Even Cargo — vidhi.chamoli@evencargo.in:** "Software Developer Assignment.pdf" (attached again 23 Dec) asking for completion "at the earliest". Assignment itself is not done — only the candidate can complete it; no reply sent from this campaign.
+- Other inbound replies in the mailbox: kratya.ai, systemsindiatech.com, adzhubmedia.com, drema.in, plus a gmail recruiter (Ayush Saxena) and an Internshala assignment reminder (Honhr).
+
+## Duplicates — never resend
+
+`careers@divyanetraai.com` (`1a1fc92341d63b8c`), `careers@kailasacapital.in` (`1a1ef4b1e92bc5c0`), `sajjad@interstell.ai`, `careers@getrova.ai` (`1a26378261350c95`), `info@onified.ai` (`1a2c030ace30bcfa`), plus legacy duplicates found in `campaign/data/sent_emails_p*.txt` (e.g. hr@saralpro.com, hr@braintechnosys.com, hr@webcoir.com).
+
+## Verified pending (portal / form only — no email channel, so not counted as sent)
+
+Basepair, Onelogica, Avalon, Vutto, Pulse360, Vegavid, OneShopAI, The Economic Times, Sowaka (Premium-gated). Newly added to the same bucket this batch: FreechargeBiz (Google Form), AceVector, Dhanzo, Livekeeping, Nected, NIIT, Rockwell Automation (also academically ineligible — MCA/M.Tech).
+
+## Excluded / ineligible (tracked, not applied)
+
+DIVINE LAB (unpaid), Akshora ₹8–15k, ThekeYaar ₹10k, Toadster ₹8–10k, WebCoir ₹8–12k, Nivesh ₹10k, Litost (1–5 yrs), Atomise (2–4 yrs), GFG Trainer, TGH (2023–26), CodeStore/Medifyles UX, Emerson Marketing, Marg/Monevia/Vecmocon PM, Lupira (unpaid), CSG Technosol ₹15k, Impressico (2026-grad batch only), NosNia.ai (requires 80%/8.0 CGPA consistently — candidate has 7.2), Rockwell Automation (MCA/M.Tech).
+
+## Dead ends (do not retry)
+
+- **Indeed viewjob pages** redirect to a sign-in wall — unusable.
+- HireDoor "Apply button" / "Google Form" listings never expose an email; award only as pending.
+- HireDoor search for Faridabad returns 0; Greater Noida query falls back to unrelated listings.
+- `jobcrate.work` Faridabad index has only 2 postings (both AppCode/Gabson) and no email for Gabson; the Greater Noida URL 404s.
+- `vaautech.com/careers` does not resolve; the email came from the employer's own Indeed ad text.
+- Scribd "fresher jobs" roundups have obfuscated emails (`[Link]`) and stale dates — not a source.
+- Aggregator SERPs (Glassdoor/Adzuna/Internshala/Wellfound/freshersworld) rarely print real emails; Glassdoor snippets sometimes do (that is how braintechnosys and vaautech surfaced).
+
+## Next queued work
+
+1. Keep monitoring the two live threads (Zaystack test, Even Cargo assignment).
+2. Greater Noida / Faridabad: only company career pages and Glassdoor/Indeed snippet mining produce emails — batch 3–4 snippet searches per round.
+3. Re-check HireDoor Gurugram page 3 (41–56) — Interstell AI (dupe), CashKaro, SolarSquare, RMgX, SBNRI, ID Tech, Careers360 still unreviewed.
+4. `campaign/update_tracker_13.py` is the current tracker appender (row 13 + full dashboard rewrite). `campaign/update_tracker.py` still carries rows 7–12; edit its `NEW` list before any re-run — it appends blindly.
+
+## Resume / email standard
+
+Resume PDF: `campaign/resume/Abhishek_Kumar_BTech_CSE_2027_Resume.pdf` — attached to every send.
+Subject: `Application for <Role> | Abhishek Kumar | B.Tech CSE 2027`. Body: three short paragraphs, only resume-verifiable projects/metrics, honest gap disclosure, single recipient, sign-off with phone / email / LinkedIn / GitHub.
