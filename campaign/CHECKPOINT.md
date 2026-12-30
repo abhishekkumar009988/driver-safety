@@ -9,10 +9,10 @@
 
 | Metric | Value |
 |---|---|
-| Confirmed sends (Gmail Sent, PDF attached) | **18** |
-| Remaining to 300 | **282** |
-| Gurugram / Gurgaon | 8 |
-| Noida | 6 |
+| Confirmed sends (Gmail Sent, PDF attached) | **20** |
+| Remaining to 300 | **280** |
+| Gurugram / Gurgaon | 9 |
+| Noida | 7 |
 | Faridabad | 2 |
 | Delhi / New Delhi | 1 |
 | Greater Noida | 1 |
@@ -39,6 +39,8 @@
 | 16 | ARCLOGIQ | Software Developer Intern (→ full-time) | Noida | rahul@arclogiq.com | `1a2c72e8396a6304` |
 | 17 | Chetu Inc. | Python / Django Developer | Noida | anamikas2@chetu.com | `1a2c72ebe72b5b57` |
 | 18 | ENCO | Software Developer Intern (+8 LPA PPO, ₹25k) | Gurugram | Talent@enco.in | `1a2c7367b09dc498` |
+| 19 | Footprints Preschool | Software Engineer Trainee (PHP/React) | Noida | nidhi.garg@footprintseducation.in | `1a2c73d6e0a79f94` |
+| 20 | Siemens Energy | Software Engineer Intern (2027 batch, ML) | Gurgaon | shayar.choksi.seil@siemens-energy.com | `1a2c73d71ed7b495` |
 
 Plus one non-application reply sent in an existing thread: Zaystack (Gurugram, Robotics & Physical AI Intern) — message `1a2c72520facf665`, confirming readiness for their upcoming hands-on coding test.
 
@@ -91,3 +93,13 @@ DIVINE LAB (unpaid), Akshora ₹8–15k, ThekeYaar ₹10k, Toadster ₹8–10k, 
 
 Resume PDF: `campaign/resume/Abhishek_Kumar_BTech_CSE_2027_Resume.pdf` — attached to every send.
 Subject: `Application for <Role> | Abhishek Kumar | B.Tech CSE 2027`. Body: three short paragraphs, only resume-verifiable projects/metrics, honest gap disclosure, single recipient, sign-off with phone / email / LinkedIn / GitHub.
+
+## Discovery breakthrough - 30 Dec 2026
+
+The `web_search` pattern **`site:hiredoor.in "Mail to"`** returns the *How to apply* field in the result snippet, i.e. the employer email, without loading the listing. This is now the best email source for NCR. Variants tried: `"Mail to" python developer Noida OR "Greater Noida" OR Faridabad`, `"Mail to" "New Delhi" software developer intern`, `"Mail to" "software" intern Gurugram 2027 batch backend`.
+
+Emails surfaced this way: ENCO `Talent@enco.in`, Footprints `nidhi.garg@footprintseducation.in`, Siemens Energy `shayar.choksi.seil@siemens-energy.com`, ixigo `Asmita.pant@travenues.com`, Hanging Panda `hr@hangingpanda.com`, AYE Finance `aman.trivedi@ayefin.com`, Alcovia `sahil@alcovia.life`, AstroTalk `hiring@astrotalk.com`, PineQ Lab `aditya@pineqlab.com`, Beroe `smitha@beroe-inc.com`, BuiltbyGSV `admin@builtbygsv.in`, Xocket `hello@fynolabs.si`, Digital Back Office `havila.kayithi@digitalbackoffice.co.uk`.
+
+**Already contacted earlier in the campaign (do not resend):** ixigo, Hanging Panda, AYE Finance, Alcovia.
+
+**Rejected on scope/eligibility:** AstroTalk (1-3 yrs), PineQ Lab (Java, 2023-2026 batch), Beroe (spreadsheet-heavy procurement analytics), Skylar Technology (MCA 2026 only), Sowaka / Provana / Otoma8 (email premium-hidden), TGH (2023-2026), all remote-only roles (Xocket, Digital Back Office, BuiltbyGSV, GoAified) because the brief is Delhi NCR.
