@@ -207,3 +207,38 @@ Drafts 7-13 were written this pass. Each carries a listing-specific gap disclosu
 ## Fourth consecutive rate-limit block
 
 `send_draft` was attempted twice in the 30 Dec pass on draft 1 (`r5884910135263102610`), once at the start and once after the seven new drafts were written. Both returned `rate_limited`: "Both Gmail send tools are blocked for the rest of this reply." Confirmed sends therefore stay at **39**. `create_draft` continues to work, which is why the queue grew from 6 to 13 while the send count did not move.
+
+## Pass 2 on the HireDoor channel - queue now 16
+
+Three more verified addresses with published emails, appended to the queue:
+
+| # | Draft ID | To | Company / role | Location / pay |
+|---|---|---|---|---|
+| 14 | `r2219863338570701698` | sahil@alcovia.life | Alcovia - SDE Intern (+PPO) | **Gurugram**, Rs 35,000/mo, 2025-2027 batch |
+| 15 | `r-6784385972610901931` | admin@builtbygsv.in | BuiltbyGSV - Software Developer Intern | Remote, Rs 20,000/mo, 2026-2028 batch |
+| 16 | `r4792821056549555652` | chirag@dxora.com | Dxora Technologies - Software Full Stack Intern | Remote, Rs 20-25k, batch listed as 2026 + 2028 only |
+
+- Alcovia asked for a shipped LLM/agent/RAG project with a link; the draft states plainly that no such project exists and offers a practical task instead.
+- BuiltbyGSV specified its own subject line ("Application: Software Developer Intern - 6 months"), used verbatim.
+- Dxora omits 2027 from its eligible batches; the draft asks them to confirm eligibility and discloses no Next.js/MongoDB.
+
+## Rejected this pass
+
+- **Polymath AI** (Delhi NCR / remote, Rs 30,000/mo, 2025-2028 batch, generative AI) - genuinely strong fit, but the listing says "Apply through the Apply button" and the JobLagGayi mirror confirms a linked form. **No email published**, so it is a portal application and out of scope pending the candidate's approval.
+- **Noise** (Gurugram, Rs 40,000/mo, 2026-2027 batch, software engineering intern with PPO) - application form only, no address.
+- **eBasics Services** (Noida) and **Apna Mart** (Gurugram SDE intern, Rs 4 LPA, Python/Django/Flask/FastAPI) - both portal-only (Apna Mart sits on Wellfound, no email).
+- **Byte Byte Workshop** (remote, Rs 15,000) - contact address is `bytebyteworkshop@gmail.com`, a personal Gmail, which the campaign rules exclude.
+- **Kulfiii / Barfiii** (remote, React/Node) - no stipend stated anywhere in the posting.
+- **Crework Labs** (remote, Rs 10-40k) - application is a Notion doc, no address.
+- **`levio9x12@gmail.com`** - 3D/Blender portfolio role, wrong skill set and a personal address.
+- **`nikhil@creativeflakes.com`** - the Reddit megathread interleaves several postings; the "2027 batch, Rs 35-40k, January 2027 start" text cannot be reliably attributed to this employer, so it was not used.
+
+## Five consecutive rate-limit blocks
+
+`send_draft` was attempted at the start of the 30 Dec pass 2 on draft 1 (`r5884910135263102610`) and returned `rate_limited` again. Confirmed sends remain **39**; the queue stands at **16 written drafts, none sent**.
+
+## Where the addresses actually are, and where they are not
+
+HireDoor job pages: high yield, because "Mail to <address>" is printed in the public page text. Two passes, ten addresses, of which three were rejected on pay or address type.
+
+Everything else was thin this pass. Polymath AI, Noise, Apna Mart, eBasics - all the good NCR internships at Rs 25-40k turned out to be form submissions with no published address. Telegram is exhausted back to August 2026 (posts 4985-5011 were all experienced, Pune, Mumbai, Singapore, Gwalior, Jaipur or unpaid). General web search returns 2022-2023 Scribd and Google Groups dumps with addresses redacted.
