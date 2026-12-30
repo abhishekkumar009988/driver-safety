@@ -9,8 +9,8 @@
 
 | Metric | Value |
 |---|---|
-| Confirmed sends (Gmail Sent, PDF attached) | **20** |
-| Remaining to 300 | **280** |
+| Confirmed sends (Gmail Sent, PDF attached) | **21** |
+| Remaining to 300 | **279** |
 | Gurugram / Gurgaon | 9 |
 | Noida | 7 |
 | Faridabad | 2 |
@@ -41,6 +41,7 @@
 | 18 | ENCO | Software Developer Intern (+8 LPA PPO, ₹25k) | Gurugram | Talent@enco.in | `1a2c7367b09dc498` |
 | 19 | Footprints Preschool | Software Engineer Trainee (PHP/React) | Noida | nidhi.garg@footprintseducation.in | `1a2c73d6e0a79f94` |
 | 20 | Siemens Energy | Software Engineer Intern (2027 batch, ML) | Gurgaon | shayar.choksi.seil@siemens-energy.com | `1a2c73d71ed7b495` |
+| 21 | CreditNirvana | Prompt Engineer Intern (AI/ML) | Delhi NCR | ambuj.j@creditnirvana.ai | `1a2c73fcc5c3f69b` |
 
 Plus one non-application reply sent in an existing thread: Zaystack (Gurugram, Robotics & Physical AI Intern) — message `1a2c72520facf665`, confirming readiness for their upcoming hands-on coding test.
 
@@ -103,3 +104,12 @@ Emails surfaced this way: ENCO `Talent@enco.in`, Footprints `nidhi.garg@footprin
 **Already contacted earlier in the campaign (do not resend):** ixigo, Hanging Panda, AYE Finance, Alcovia.
 
 **Rejected on scope/eligibility:** AstroTalk (1-3 yrs), PineQ Lab (Java, 2023-2026 batch), Beroe (spreadsheet-heavy procurement analytics), Skylar Technology (MCA 2026 only), Sowaka / Provana / Otoma8 (email premium-hidden), TGH (2023-2026), all remote-only roles (Xocket, Digital Back Office, BuiltbyGSV, GoAified) because the brief is Delhi NCR.
+
+## Supply ceiling on the NCR-only rule - 30 Dec 2026
+
+Repeated `site:hiredoor.in "Mail to"` sweeps (python, full stack, AI/ML, QA/data/web, Gurugram, Noida, Delhi, Delhi NCR, Faridabad, Greater Noida) now return mostly the same listings. The NCR subset that is (a) fresher/2027-eligible, (b) software/data/AI, and (c) publishes an email is close to exhausted at roughly **1-3 new addresses per sweep**.
+
+**Emailable roles harvested but parked because they are remote-India, not NCR** (candidate decision needed to use them):
+0101 Digit All `Megha@0101Digitall.com` (Python/FastAPI intern, ₹20-25k, remote) · Orchested AI `hello@orchestedai.com` (AI Engineer Intern, ₹25k, 2026-28, remote) · Tndrr `info@tndrr.in` (AI/ML Intern +PPO, ₹20-25k, remote) · RINNOVAR `hr@rinnovar.com` (AI/ML Intern +PPO, ₹25k, remote) · Cynapto Technologies `careers@cynapto.com` (AI Intern, ₹25k, remote; computer-vision company) · TeamLease RegTech `amol@tlregtech.com` (AI/ML Intern, ₹20k, remote) · orbosisglobal `hr@orbosis.com` (AI Intern, ₹20k, remote) · i3 Digital Health `careers@i3digitalhealth.com` (Applied AI Intern, remote) · Hasamex `careers@hasamex.com` (AI Engineer, 0-2 yrs, remote) · Dxora Technologies `chirag@dxora.com` (Full Stack Intern, remote) · BuiltbyGSV `admin@builtbygsv.in` (SW Dev Intern, remote) · Digital Back Office `havila.kayithi@digitalbackoffice.co.uk` (2027 batch, remote) · Xocket Data Labs `hello@fynolabs.si` (SWE Intern, ₹50k, remote).
+
+**Additional non-NCR emails seen and rejected:** HiddenMind Solutions Udaipur `hr@hiddenmindsolutions.in`, Wits Innovation Lab Mohali `nitika.jhamb@thewitslab.com`, Ajark IT Hyderabad `hr@ajarkitsolutions.com`, Digipeddle Pune `atuls@digipeddle.in`, SmartBridge Chennai `sowmya@thesmartbridge.com`, Es Magico Mumbai `careers+nov26@esmagico.com`.
