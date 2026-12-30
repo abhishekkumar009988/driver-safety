@@ -135,3 +135,12 @@ Rejected on pay/eligibility this pass: WebCoir (Rs 8-12k), Innowrap QA (Rs 10k),
 **Draft left unsent:** `contact@mployix.com` (Mployix, AI/ML Engineer, remote, 0-3 yrs, recent grads encouraged) - the Gmail draft id is `r5884910135263102610`; the send hit Gmail's rate limit, so it must be sent (or discarded) at the start of the next pass.
 
 **Rejected from the same source:** `hr@aiindia.ai` (Pune on-site, Rs 5-10k), `Mohit.Kumar@Ksolves.com` (SAP-ABAP trainee, out of role scope), `neha.pandey@bluethinkinc.com` (stale May 2025 walk-in, PHP), `arushi.s@frigga.cloud` (DevOps intern, out of scope), `shubhangi@questhiring.com` (2024/2025 passouts only), `astha@questhiring.com` (4-6 yrs), `kashish@code1.dev` (3-7 yrs), `info@cfmsolutions.in` / `naman@matrixbuz.in` / `betina.sabu@fugetroncorp.com` (on-site outside NCR).
+
+## Queued drafts awaiting send (Gmail rate limit hit twice on 30 Dec)
+
+Two composed drafts could not be sent because Gmail throttled the account ("Both Gmail send tools are blocked for the rest of this reply"). Send BOTH at the start of the next pass, then tick them into the sheet as rows 40 and 41:
+
+1. `r5884910135263102610` -> `contact@mployix.com` (Mployix, AI/ML Engineer, remote, 0-3 yrs, recent grads encouraged)
+2. `r-8076227681036302850` -> `preeti.chamoli@quicksuntech.com` (QuickSun Technologies, AI Engineer, **Gurugram**, 6 months-1 year exp, Python/ML/GenAI/LLM/API)
+
+Discovery kept running while sends were blocked. `t.me/s/AiIndiaJobs` older pages (`?before=5012`, chunks 1-2) yielded QuickSun above and nothing else eligible: Coreshield `hr@coreshield.io` is an SDET-2 (experienced) req, Flytxt `vaisakh.soman@flytxt.com` is Navi Mumbai on-site, Gravit `reachus@gravitinfosystems.com` is Gwalior on-site only, Ainventions/DataBluesLabs already sent, Eduhaus is freelance-by-phone, InReason (Delhi) is a Google Form, Quest Hiring is 4-6 yrs.
