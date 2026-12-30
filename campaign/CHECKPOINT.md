@@ -9,9 +9,9 @@
 
 | Metric | Value |
 |---|---|
-| Confirmed sends (Gmail Sent, PDF attached) | **17** |
-| Remaining to 300 | **283** |
-| Gurugram / Gurgaon | 7 |
+| Confirmed sends (Gmail Sent, PDF attached) | **18** |
+| Remaining to 300 | **282** |
+| Gurugram / Gurgaon | 8 |
 | Noida | 6 |
 | Faridabad | 2 |
 | Delhi / New Delhi | 1 |
@@ -38,6 +38,7 @@
 | 15 | Essence Software Solutions | PHP Developer (0–6 months) | Gurugram | hr@essencesoftwares.com | `1a2c72e81f416bbc` |
 | 16 | ARCLOGIQ | Software Developer Intern (→ full-time) | Noida | rahul@arclogiq.com | `1a2c72e8396a6304` |
 | 17 | Chetu Inc. | Python / Django Developer | Noida | anamikas2@chetu.com | `1a2c72ebe72b5b57` |
+| 18 | ENCO | Software Developer Intern (+8 LPA PPO, ₹25k) | Gurugram | Talent@enco.in | `1a2c7367b09dc498` |
 
 Plus one non-application reply sent in an existing thread: Zaystack (Gurugram, Robotics & Physical AI Intern) — message `1a2c72520facf665`, confirming readiness for their upcoming hands-on coding test.
 
