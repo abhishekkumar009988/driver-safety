@@ -4,7 +4,7 @@
 - Total target: 300 successfully sent unique applications
 - Successfully sent (confirmed in Gmail Sent, PDF attached, verified): **12**
 - Remaining to target: **288**
-- Location split (cumulative): Gurugram 7, Noida 4, Faridabad 1, Delhi 1, Greater Noida 0
+- Location split (cumulative): Gurugram 6, Noida 4, Faridabad 1, Delhi 1, Greater Noida 0
 
 ## Last processed company / message
 - Last processed company: GradRight Inc. (people@gradright.com)
