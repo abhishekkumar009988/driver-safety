@@ -377,3 +377,23 @@ Two risk notes recorded: the sender uses a personal Gmail address rather than a 
 ## Tenth consecutive block
 
 `send_draft` on `r7878043614155455044` (the BAAP clarification reply) returned `rate_limited`. Five different drafts have now been attempted across six turns. Confirmed sends: **39**. Drafts held: **27** (25 applications, the BAAP reply, the Shitashii reply).
+
+## Portals approved by the candidate (30 Dec), and what that changes
+
+The candidate approved portal applications in this session. The pack is `campaign/PORTAL_SUBMISSIONS.md`: 15 tiered targets, each with the listing link, the employer ATS link where exposed, apply-by dates, resume keywords to mirror, and a ready-to-paste note written from verified project facts with a role-specific gap line.
+
+Tier 1 (Gurugram/Delhi, best fit): JLL Intern Tech & AI Automation (Gurugram on-site, 3 months, **apply by 8 Jan 2027**, direct Workday link captured), GoKwik Intern Software Development (Gurugram), Lummus Technology Technical Internship (Gurugram), Vara 5 Technical Intern AI & Full-stack (Delhi).
+
+Tier 2: Interview Kickstart Agentic AI (remote), AryaXAI AI Agent Engineer (remote), One Impression AI Generalist (remote), Genpact Tech Associate Application Development 5A (Noida), IQVIA Intern (Noida/Bengaluru), ESA-JLL Tech & AI Automation (Gurugram/remote).
+
+Tier 3: Microsoft Applied Sciences and Data Science interns (Gurugram/Noida preference), YesMadam Product Intern (Noida), Training Basket DevOps and Web Developer interns (Noida/Delhi).
+
+Also catalogued the 2027 hiring drives: **Infosys Systems Engineer is open now** and free to register; TCS NQT, Wipro Elite NTH and Capgemini are expected but unannounced; Cognizant GenC, Infosys SP and TCS CodeVita round 1 are closed.
+
+### Hard limit that has to be stated plainly
+
+There is no browser control in this session. `fetch_page` reads pages; it cannot fill or submit a form. So portal work means preparing the pack, not filing the applications. Each row is about two minutes of the candidate's own clicking, with every answer pre-written. This was said in the turn rather than implied, because "I worked the portals" without submissions would be a false claim.
+
+## Eleventh consecutive block
+
+`send_draft` was attempted twice this turn - first on the BAAP clarification reply `r7878043614155455044` (which the candidate explicitly asked to send), then on Babaclick `r-2962518784304759899`. Both returned `rate_limited`. Six distinct drafts tried across seven turns. Confirmed sends remain **39**.
