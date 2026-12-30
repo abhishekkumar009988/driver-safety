@@ -9,8 +9,8 @@
 
 | Metric | Value |
 |---|---|
-| Confirmed sends (Gmail Sent, PDF attached) | **34** |
-| Remaining to 300 | **266** |
+| Confirmed sends (Gmail Sent, PDF attached) | **36** |
+| Remaining to 300 | **264** |
 | Gurugram / Gurgaon | 9 |
 | Noida | 7 |
 | Faridabad | 2 |
@@ -117,3 +117,13 @@ Repeated `site:hiredoor.in "Mail to"` sweeps (python, full stack, AI/ML, QA/data
 0101 Digit All `Megha@0101Digitall.com` (Python/FastAPI intern, ₹20-25k, remote) · Orchested AI `hello@orchestedai.com` (AI Engineer Intern, ₹25k, 2026-28, remote) · Tndrr `info@tndrr.in` (AI/ML Intern +PPO, ₹20-25k, remote) · RINNOVAR `hr@rinnovar.com` (AI/ML Intern +PPO, ₹25k, remote) · Cynapto Technologies `careers@cynapto.com` (AI Intern, ₹25k, remote; computer-vision company) · TeamLease RegTech `amol@tlregtech.com` (AI/ML Intern, ₹20k, remote) · orbosisglobal `hr@orbosis.com` (AI Intern, ₹20k, remote) · i3 Digital Health `careers@i3digitalhealth.com` (Applied AI Intern, remote) · Hasamex `careers@hasamex.com` (AI Engineer, 0-2 yrs, remote) · Dxora Technologies `chirag@dxora.com` (Full Stack Intern, remote) · BuiltbyGSV `admin@builtbygsv.in` (SW Dev Intern, remote) · Digital Back Office `havila.kayithi@digitalbackoffice.co.uk` (2027 batch, remote) · Xocket Data Labs `hello@fynolabs.si` (SWE Intern, ₹50k, remote).
 
 **Additional non-NCR emails seen and rejected:** HiddenMind Solutions Udaipur `hr@hiddenmindsolutions.in`, Wits Innovation Lab Mohali `nitika.jhamb@thewitslab.com`, Ajark IT Hyderabad `hr@ajarkitsolutions.com`, Digipeddle Pune `atuls@digipeddle.in`, SmartBridge Chennai `sowmya@thesmartbridge.com`, Es Magico Mumbai `careers+nov26@esmagico.com`.
+
+## Address-supply status - 30 Dec 2026 (after 36 sends)
+
+HireDoor's NCR intern pool is effectively drained for this profile: `/jobs/noida/software-engineer-intern` returns **0 verified jobs**, `/jobs/greater-noida` returns 1 non-software job, and Delhipages are product/design heavy. Repeated `site:hiredoor.in "Mail to"` sweeps with new keyword sets now return the same 8-10 listings already actioned.
+
+Duplicates confirmed and never to resend: MTAP `recruitment@mtap.in` (sent twice earlier), AppSuccessor `career@appsuccessor.com` (sent three times), WebCoir `hr@webcoir.com` (twice), Yoekisoft `tanya@yoekisoft.com`, DreamSol, BlackBull.
+
+Rejected on pay/eligibility this pass: WebCoir (Rs 8-12k), Innowrap QA (Rs 10k), ID Tech QA (Rs 15k), PineQ Lab (Java, 2023-26 batch), AstroTalk (1-3 yrs), Skylar (MCA 2026), TGH (2023-26), Softmason (Rs 2.8-3.2 LPA), BlackBull (Flutter, no Flutter experience).
+
+**Two channels that would add volume but are NOT email applications** (candidate decision): off-campus drives and portal applications - e.g. HCLTech AMP 2027 Graduate Engineer Trainee at freshers.hcltech.com (70% throughout or 65% for Lucknow/Nagpur/Vijayawada/Madurai), Sequretek Noida Python/AI-ML intern Rs 34k via myinternships.in, Gramener Noida AI/ML intern Rs 26k, RoadVision AI Delhi NCR (Google Form), Square Yards Gurugram QA intern.
