@@ -397,3 +397,33 @@ There is no browser control in this session. `fetch_page` reads pages; it cannot
 ## Eleventh consecutive block
 
 `send_draft` was attempted twice this turn - first on the BAAP clarification reply `r7878043614155455044` (which the candidate explicitly asked to send), then on Babaclick `r-2962518784304759899`. Both returned `rate_limited`. Six distinct drafts tried across seven turns. Confirmed sends remain **39**.
+
+## Pass 7 — HireDoor detail pages as an address source (30 Dec)
+
+HireDoor's listing page does not show addresses, but each job's own page prints `How to apply Mail to <address>` when the employer published one. That makes it a workable address source, unlike the aggregators on the blacklist. Five employers had a published address, a paid stipend, and a 2027-eligible or unstated batch:
+
+| Employer | Role | Mode | Pay | Address | Draft |
+|---|---|---|---|---|---|
+| ZeroForg | Forward Deployed Intern | Gurugram, hybrid, 3 days/wk | Rs 30,000/mo | `hello@zeroforg.com` | `r74196569651143489` |
+| WeLaunch | Machine Learning Engineer Intern | Remote | Rs 50,000/mo | `hr@welaunch.ai` | `r6945592734070141274` |
+| Evron Capital | AI Automation Intern | Remote | Rs 20,000-25,000/mo | `Info@evroncapital.com` | `r6799980672195344107` |
+| SYplat Labs | AI & Cloud Engineering Intern | Remote | Rs 20,000/mo | `info@syplat.com` | `r-7141734420286248808` |
+| AAVIL Inc | AI/ML Developer | Remote | Rs 25,000-35,000/mo | `SakshiG@aavilabs.com` | `r-133684620295165260` |
+
+Two of these specified a subject line, honoured verbatim: ZeroForg's `Application: Forward Deployed Intern`, Evron's `AI Intern`. Evron also demanded three specific things in the body - a demonstration of something automated, an AI tool considered overrated, and availability - all three are answered inside the draft.
+
+**AAVIL needed an awkward answer, so it got one.** The listing requires immediate joining plus a two-year employment bond. The candidate graduates in 2027. The draft says so directly: internship now, full-time conversion mid-2027, willing to discuss the bond at that point but not to sign one that starts before the degree finishes. Sending a resume that pretends otherwise would have been the wrong move.
+
+### What this pass cost and produced
+
+Roughly fourteen page fetches to find five addresses. Most HireDoor and Carrerlift listings now route to Unstop, Wellfound, Google Forms or a company ATS, which are portal paths, not email paths. That is the honest yield: **5 new drafts, 0 new sends.** Cumulative unsent queue is now 32 drafts against 39 sends.
+
+Portal-only targets added to the pack this pass: Bodhan AI Agentic AI Engineer Intern (remote, Rs 30,000, Google Form), Vutto Software Engineering Intern (Gurugram, Rs 30,000, Google Form), GoAified AI Agent Engineer Internship (Delhi on-site, Rs 10,000-30,000, Unstop - founder is ex-Atlassian Rovo, closest match to agent work), Teeoff Technologies Java Developer Intern (Gurugram on-site), Onelogica Data Engineering Intern (Noida on-site), Lexsi Labs AI Agent Engineer Intern (remote, Rs 50,000, Screenloop), MikeLegal Python Backend Intern (remote, Wellfound).
+
+**JLL correction:** the official posting states **no stipend at all**, and the application closes **8 January 2027**. It is the best-fit NCR role on the board, but it must not be described as paid - ask before applying if a stipend matters.
+
+**Trap found and avoided:** HireDoor hides some addresses behind its paid tier (Sowaka, dubdub both show `Application email is hidden for non-premium members`). Those are not addresses to guess at. They stay unmined, and no draft was invented for them.
+
+## Twelfth consecutive send block
+
+`send_draft` attempted on Mployix `r5884910135263102610` (queue head) and then on ZeroForg `r74196569651143489`. Both `rate_limited`. Confirmed sends remain **39**.

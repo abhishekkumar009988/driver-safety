@@ -138,3 +138,28 @@ Verified facts used in every note (do not add numbers that are not here):
 ## Track what you submit
 
 Add a row per submission to the workbook (`Delhi_NCR_300_Job_Applications.xlsx`) with company, role, location, date, and the confirmation ID. Portal applications and email applications should be counted separately — the campaign's 39 confirmed sends are email only, and none of these 15 are included in that number yet.
+
+---
+
+## Added 30 Dec — seven more portal targets found while mining for addresses
+
+These surfaced on HireDoor's verified-jobs board (checked 30 Dec 2026). None publishes an email address, so they belong here rather than in the email queue.
+
+| # | Employer | Role | Location | Pay | Route | Why it matters |
+|---|---|---|---|---|---|---|
+| 1 | **GoAified** | AI Agent Engineer Internship | Delhi on-site (also Bengaluru) | Rs 10,000–30,000/mo | `unstop.com/internships/ai-agent-engineer-internship-goaified-1860675` | **Best agent match on the board.** Founder Alok Sharma is ex-Atlassian, worked on Rovo (Atlassian's AI agent platform). Stack is LangGraph, Claude, OpenAI, MCP — the same shape as the work he wants. Interns work directly with the founder on real client projects. Fresher, no batch restriction. |
+| 2 | **Bodhan AI** | Agentic AI Engineer Intern | Remote / Chennai | Rs 30,000/mo | Google Form linked from the listing | Batch 2025–2028. Wants one shareable LLM project — the OCR pipeline with a public demo satisfies this. |
+| 3 | **Vutto** | Software Engineering Intern | Gurugram | Rs 30,000/mo | Google Form | Batch 2026–2028, NCR, Delhi-based used-bike marketplace. DSA + APIs + Git, no AI depth needed. |
+| 4 | **Lexsi Labs** | AI Agent Engineer Intern | Remote / Mumbai | Rs 50,000/mo | Screenloop portal via listing | Batch 2026–2028, alignment and agent-evaluation research. Highest stipend of the group. |
+| 5 | **MikeLegal** | Python Backend Developer Intern | Remote | Rs 10,000–12,000 | Wellfound | Requires **currently in third year of B.E./B.Tech** — he is fourth year, so read this one carefully before applying; it may disqualify him. |
+| 6 | **Onelogica** | Data Engineering Intern | Noida on-site | Not disclosed | Company ATS | NCR, Python + SQL, verified open on the official page 30 Dec 2026. No stipend stated — ask. |
+| 7 | **Teeoff Technologies** | Java Developer Intern | Gurugram on-site | Not disclosed | Apply button on listing | Core Java, Spring Boot, SQL. He has **no Spring Boot** — that has to be disclosed in the note if he applies. |
+
+### Two things that changed about the JLL role
+
+1. **The official posting states no stipend.** Earlier notes treated JLL as the top NCR pick; it still is on fit, but it is unpaid or undisclosed, and the rule is no unpaid roles. Confirm the stipend before investing time.
+2. **Applications close 8 January 2027.** If any portal application gets done this week, this is the one.
+
+### Addresses that exist but are locked
+
+HireDoor shows `Application email is hidden for non-premium members` for **Sowaka** (Software Tech Intern, Gurugram, Rs 25,000, batch 2026–2028, wants "resume plus an example of something you have built", subject `Application for Tech Intern`) and **dubdub** (AI Engineer Intern, remote/Bengaluru, Rs 50,000, batch 2026–2028, subject `AI Intern - [Name]`). Both are strong matches sitting behind a Rs 99 paywall on the job board's side. Guessing an address would break the no-invented-address rule, so they are recorded as unavailable rather than mined.
