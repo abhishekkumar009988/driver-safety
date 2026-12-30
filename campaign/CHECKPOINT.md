@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |---|---|
-| Confirmed sends (Gmail Sent, PDF attached) | **13** |
-| Remaining to 300 | **287** |
+| Confirmed sends (Gmail Sent, PDF attached) | **14** |
+| Remaining to 300 | **286** |
 | Gurugram / Gurgaon | 6 |
 | Noida | 4 |
-| Faridabad | 1 |
+| Faridabad | 2 |
 | Delhi / New Delhi | 1 |
 | Greater Noida | 1 |
 
@@ -34,6 +34,7 @@
 | 11 | Cloudstok | AWS Cloud Intern + PPO (₹20–25k) | Noida | hr@cloudstok.com | `1a2c722ad3f6dfe8` |
 | 12 | GradRight | Data Analyst Intern (₹25k) | Gurugram | people@gradright.com | `1a2c722afeecc966` |
 | 13 | VAAU Technosoft | Full-Stack Dev Intern / Fresher (up to ₹2L p.a.) | Greater Noida | hr@vaautech.com | `1a2c724b1cba0d9d` |
+| 14 | Softsynth Software Solutions | Python Full Stack Developer (Fresher / Trainee) | Faridabad | info@softsynth.in | `1a2c726d05df91e8` |
 
 Plus one non-application reply sent in an existing thread: Zaystack (Gurugram, Robotics & Physical AI Intern) — message `1a2c72520facf665`, confirming readiness for their upcoming hands-on coding test.
 
@@ -63,6 +64,9 @@ DIVINE LAB (unpaid), Akshora ₹8–15k, ThekeYaar ₹10k, Toadster ₹8–10k, 
 - `jobcrate.work` Faridabad index has only 2 postings (both AppCode/Gabson) and no email for Gabson; the Greater Noida URL 404s.
 - `vaautech.com/careers` does not resolve; the email came from the employer's own Indeed ad text.
 - Scribd "fresher jobs" roundups have obfuscated emails (`[Link]`) and stale dates — not a source.
+- **placementindia.com** detail pages never print an email (register-to-apply wall); only its *listing* pages sometimes carry the employer's "Send your resume to hr@..." text. One email (hr@nextmoveindia.in) came from there and turned out to be an **already-contacted duplicate**.
+- **Indeed index pages** (`in.indeed.com/q-...-jobs.html`) are fetchable, but each fetch exposes the full JD of only one posting; the email-bearing text mostly appears inside search-result snippets instead.
+- Companies surfaced but **rejected this round**: Xelium Technologies (hr@xeliumtech.com — sales/HR interns only), Ritco Logistics (careers@ritcologistics.com — Android, 3–5 yrs), Invokhr (front-end, 4+ yrs), 10decoders (hr@10decoders.com — Madurai), PCDS Infotech (Mumbai), Aryson Technologies (₹3–5k stipend), Debox Technology (hr@deboxtechnology.com — Greater Noida but ₹5–10k, below floor), VERTS (functional ERP, ₹6k traineeship + 1.5-yr bond), Hexa Red (customer care), RecruitNest (HR intern), LIYAN/JustCode (2022 posts, city unverified), AU Bank (deepanshu.wadhwa@aubank.in — location not NCR).
 - Aggregator SERPs (Glassdoor/Adzuna/Internshala/Wellfound/freshersworld) rarely print real emails; Glassdoor snippets sometimes do (that is how braintechnosys and vaautech surfaced).
 
 ## Next queued work
