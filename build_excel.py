@@ -101,7 +101,7 @@ dash.cell(row=r0+len(kpis)+2, column=1, value='HONEST STATUS (2027-01-02)').font
 notes = [
  '• 500+ successful applications is the MINIMUM objective — NOT yet achieved. Do not read this workbook as claiming 500 sent.',
  '• This tracker currently logs verified Gmail submissions and known prior applications (201± total in Sent folder; pagination incomplete).',
- '• 14 applications sent today (Spirehub, Fusionpact, Appzlogic, Xpecto, Prismberry + 9 MCA/ZaubaCorp-published contacts: Vijatshi, Expedite, Beyondsoft, Nerdapplabs, Sofcon, Notjuzapp, Techsoft Informatics, Eastcore, Legalsubmit). Prior session sends identified via targeted Sent searches.',
+ '• 15 applications sent 2027-01-02 (Spirehub, Fusionpact, Appzlogic, Xpecto, Prismberry + 10 MCA/job-board-published contacts: Vijatshi, Expedite, Beyondsoft, Nerdapplabs, Sofcon, Notjuzapp, Techsoft Informatics, Eastcore, Legalsubmit, Genicminds Tech) + 1 IKGPTU placement-cell inquiry. Prior session sends merged into the log (targeted Sent searches + user-confirmed).',
  '• Every application in this workbook is backed by a Gmail message ID or explicitly marked as pending portal/other action.',
  '• Gmail API quota is rate-limited; sends are paced. Discovery continues across MCA/Justdial/GoodFirms/portals — see 23_Source_Coverage.',
 ]
@@ -202,26 +202,8 @@ for col, wd in zip('ABCDEF',[28,38,30,50,60,46]): ws.column_dimensions[col].widt
 
 # 13_Applications_Sent — combine log + known prior sends
 sent_log_rows = list(csv.DictReader(open('Noida_Sent_Email_Log.csv')))
-prior = [
- ['2026-10-23','Agatsa Software','info@agatsa.com','Connected-device firmware / testing internship enquiry - Abhishek Kumar','Abhishek_Kumar_Embedded_IoT.pdf','1a16955c1b76db7b','1a16955c1b76db7b','SENT','Gmail Sent'],
- ['2026-10-31','Velocity Software Solutions','careers@velsof.com','Future Software & IoT Trainee Consideration – Noida | Abhishek Kumar','Abhishek_Kumar_Embedded_IoT.pdf','1a18e7e716165417','1a18e77d7bb04de7','SENT','Gmail Sent'],
- ['2026-11-20','Tele Mune','hr@telemune.com','Application – Fresher Software Engineer / 2027 Graduate Enquiry – Noida','Abhishek_Kumar_Software_Engineer.pdf','1a1fc9245466e87f','','SENT','Gmail Sent'],
- ['2026-12-23','Tele Mune','hr@telemune.com','Application for Software Engineer (Fresher)','Abhishek_Kumar_Software_Engineer.pdf','1a2a6f428e79f362','1a2a6f38b6a108e2','SENT','Gmail Sent'],
- ['2026-12-30','Tele Mune','hr@telemune.com','Application for Software Engineer (Fresher)','Abhishek_Kumar_Software_Engineer.pdf','1a2c7044a6f418a7','1a2a6f38b6a108e2','SENT','Gmail Sent'],
- ['2026-12-24','CodeStore Technologies','hr@codestoresolutions.com','Application – Trainee Software Engineer','Abhishek_Kumar_Software_Engineer.pdf','1a2a7476a46e729a','1a2a74727b66eb08','SENT','Gmail Sent'],
- ['2026-12-30','CodeStore Technologies','hr@codestoresolutions.com','Application – Trainee Software Engineer (follow-up)','Abhishek_Kumar_Software_Engineer.pdf','1a2c705be428e77b','1a2a74727b66eb08','SENT','Gmail Sent'],
- ['2026-11-08','Marquis Technologies','hr@marquistech.com','Inquiry for Entry-Level Software / Engineering Opportunities','Abhishek_Kumar_Software_Engineer.pdf','1a1bb9183a7886ca','','SENT','Gmail Sent'],
- ['2026-10-29','AppSquadz Software','hr@appsquadz.com','IoT Software & QA Trainee – Noida','Abhishek_Kumar_Embedded_IoT.pdf','1a1876efcb206358','','SENT','Gmail Sent'],
- ['2026-06-12','Appinventiv','career@appinventiv.com','Application for Internship/Job Opportunity','Abhishek_Kumar_Software_Engineer.pdf','19ebf922edb1045d','','SENT','Gmail Sent'],
- ['2026-11-20','Suretek Infosoft','careers@suretekinfosoft.com','Application – Full Stack Developer Intern / Software Engineer Trainee – Noida','Abhishek_Kumar_Full_Stack_Developer.pdf','1a1fc989b2ae772c','1a1fc989b2ae772c','SENT','Gmail Sent'],
- ['2026-12-23','Suretek Infosoft','careers@suretekinfosoft.com','Application for Full Stack Developer Intern (follow-up)','Abhishek_Kumar_Full_Stack_Developer.pdf','1a2a6f43f4274c06','1a2a6f3ef83cbff1','SENT','Gmail Sent'],
- ['2026-12-30','Suretek Infosoft','careers@suretekinfosoft.com','Application for Full Stack Developer Intern (follow-up)','Abhishek_Kumar_Full_Stack_Developer.pdf','1a2c70476a4a3f6d','1a2a6f3ef83cbff1','SENT','Gmail Sent'],
- ['2026-10-23','Akshora AI Labs','info@akshoraailabs.com','Software Development Intern application','Abhishek_Kumar_Software_Engineer.pdf','1a1680aaa75dc3ae','1a1680aaa75dc3ae','SENT','Gmail Sent'],
- ['2026-11-27','Akshora AI Labs','info@akshoraailabs.com','Re: Software Development Intern application (follow-up)','Abhishek_Kumar_Software_Engineer.pdf','1a21f581d709d37a','1a1680aaa75dc3ae','SENT','Gmail Sent'],
- ['2026-12-30','Akshora AI Labs','info@akshoraailabs.com','Application for Full-Stack Development Intern','Abhishek_Kumar_Full_Stack_Developer.pdf','1a2c778f5b5de6a2','1a2c74f8f3457ffd','SENT','Gmail Sent'],
- ['2026-10-29','Impressico Business Solutions','hiring@impressico.com','Software & QA Trainee – Noida','Abhishek_Kumar_QA_Automation.pdf','1a1876ddb212419c','1a186a70566666d4','SENT','Gmail Sent'],
-]
-sent_rows = [[r['Date'].split('T')[0], r['Company'], r['Recipient'], r['Subject'], r['Resume'], r['Gmail Message ID'], r['Gmail Thread ID'], r['Status'], r['Source']] for r in sent_log_rows] + prior
+# full history now lives in Noida_Sent_Email_Log.csv
+sent_rows = [[r['Date'].split('T')[0], r['Company'], r['Recipient'], r['Subject'], r['Resume'], r['Gmail Message ID'], r['Gmail Thread ID'], r['Status'], r['Source']] for r in sent_log_rows]
 ws = wb.create_sheet('13_Applications_Sent')
 headers = ['Date','Company','Recipient','Subject','Resume','Gmail Message ID','Gmail Thread ID','Status','Source']
 for i, h in enumerate(headers, start=1): ws.cell(row=1, column=i, value=h)

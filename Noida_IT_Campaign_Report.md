@@ -26,6 +26,13 @@
 | 3 | Eastcore Technologies (Sec 63) | manojkrs29@gmail.com (U72900UP2016PTC083784) | 1a2d539a75ded68f |
 | 3 | Legalsubmit India (Sec 62) | varunpathak123@gmail.com (U72900UP2016PTC085191) | 1a2d539eca17e2ba |
 
+## Continued again (2027-01-02, late)
+- **Genicminds Tech Pvt. Ltd. (Noida) — APPLIED** via aparajita.deb@genicminds.com (jobpakdo.in Jul-2026 listing, Interns & Freshers: Software Testing / App Development / AI/ML), msg 1a2d6652496c18dc, QA Automation resume. Second listed address (pratiksha.kawale@genicminds.com) NOT emailed (dedup). Source is a job board, not official MCA data — flagged as unverified tier.
+- Sent log CSV is now the single source of truth (32 records); tracker `13_Applications_Sent` mirrors it exactly (duplicate rows removed).
+- Leads skipped after verification: NEC GET & Wipro GET & Adobe SDE (batch restricted to 2024/2025/2026 — candidate is 2027); ICONMA walk-in (expired 2026-01-06); Spirehub second domain HR@spirehubsoftwares.com (dedup); pagenestjobs QA-intern @ Surabhi.shah@deliverit.net.in (stale 2026-04, undisclosed employer); NLB/Voiceoc/Lawtech/QualtechRPO/Mosaic references (emails masked by source); "Graduate Engineer Trainee R-36586" listing (no verifiable employer/apply link — not applied).
+- **Totals: 32 application records (15 sent 2027-01-02) + 1 IKGPTU placement-cell inquiry (msg 1a2d6644a3f01b68). 500+ target still not met.**
+- 32 sends logged; Gmail pacing kept at ~1–3 per 15 s; no bounces from today's sends so far.
+
 ## Continued (2027-01-02, later)
 - **IKGPTU Centre for Research & Advancement (placements) emailed** — placements@ptu.ac.in, msg 1a2d6644a3f01b68: requested 2027-batch off-campus registration process, Infosys SE 2027 form guidance, and eligibility rules. **This closes the "TPO channel not yet engaged" gap.**
 - Sent-log CSV completed: 17 prior sends merged → **31 application records** (14 sent today + 17 known prior).
