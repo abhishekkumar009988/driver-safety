@@ -26,6 +26,19 @@
 | 3 | Eastcore Technologies (Sec 63) | manojkrs29@gmail.com (U72900UP2016PTC083784) | 1a2d539a75ded68f |
 | 3 | Legalsubmit India (Sec 62) | varunpathak123@gmail.com (U72900UP2016PTC085191) | 1a2d539eca17e2ba |
 
+## Continued again (2027-01-02, evening)
+- **INBOX TRIAGE — 6 substantive recruiter replies, all dated 2027-01-02:**
+  1. **Aanyor / SocioLedger (Surat)** — openings: React+Laravel, Manual QA, Client Support. Process: socioledger.com signup + identify 2 platform bugs before interview; in-person Surat. **Candidate reply SENT** (msg 1a2d671110ee70f5): fresher (negotiable CTC), immediate notice, Surat on-site OK. **ACTION FOR CANDIDATE: complete the socioledger.com signup + bug hunt; interview would be in-person, Surat — outside Noida scope.**
+  2. **Nexvia Technologies (Hyderabad)** — client-based project pipeline vs standard internship; laptop provided if selected; possible PPO. **Candidate acknowledgment SENT** (msg 1a2d6712027bf42d) asking for next steps/timeline.
+  3. **ElyteSpark Innovations Pvt. Ltd. ("IBM partner", sandhya@elytespark.com) — FEE-BASED program**: ₹4,000–₹7,000 fee; "stipend" up to ₹15,000 only *after* completion and performance-based; **no job or placement guarantee**. **DO NOT PAY — this is not employment; not pursued.**
+  4. **MachineAstro** — rejected (Firmware Intern; msg 1a2d594be681d65f).
+  5. **MECHINT** — rejected: role not open to 2027 CSE graduates (msg 1a2d54f562b8d445).
+  6. **JanyuTech** — rejected: gave opportunity to "needy one" after candidate indicated a joined elsewhere (msg 1a2d55875079af48).
+  - Non-actions: CaratLane Freshdesk auto ticket-survey (1a2d5e5979646e4f); hirist/LinkedIn alerts — ignored.
+  - All six companies logged in master CSV with Response Status (totals: 29 rows). Tracker sheets 16/17/18 updated; dashboard gains two live KPIs (recruiter replies, rejections).
+- Tracker now: 32 application records + 2 recruiter correspondence sends (Aanyor, Nexvia) in checkpoint sent-ids (32 + 2 = 34? — checkpoint sent_message_ids extended with both replies).
+- **500+ target unchanged: unmet.** New recommended focus: **close the Aanyor/SocioLedger loop (2 bugs + application) this week** and wait for Aanyor/Nexvia shortlist decisions instead of adding more cold volume.
+
 ## Continued again (2027-01-02, late)
 - **Genicminds Tech Pvt. Ltd. (Noida) — APPLIED** via aparajita.deb@genicminds.com (jobpakdo.in Jul-2026 listing, Interns & Freshers: Software Testing / App Development / AI/ML), msg 1a2d6652496c18dc, QA Automation resume. Second listed address (pratiksha.kawale@genicminds.com) NOT emailed (dedup). Source is a job board, not official MCA data — flagged as unverified tier.
 - Sent log CSV is now the single source of truth (32 records); tracker `13_Applications_Sent` mirrors it exactly (duplicate rows removed).

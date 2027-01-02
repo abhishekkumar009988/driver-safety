@@ -80,6 +80,8 @@ kpis = [
  ('Verified recruitment emails (published)', "=COUNTIF('02_All_Companies'!AM2:AM10000,\"Officially published\")+COUNTIF('02_All_Companies'!AM2:AM10000,\"Published by recruiter\")+COUNTIF('02_All_Companies'!AM2:AM10000,\"Published in recruitment notice\")"),
  ('Confirmed operational companies', "=COUNTIF('02_All_Companies'!K2:K10000,\"Confirmed operational\")"),
  ('Applications pending (portal/no email)', "=COUNTIF('02_All_Companies'!BF2:BF10000,\"Pending\")"),
+ ('Follow-up replies received (recruiters)', "=COUNTA('16_Recruiter_Replies'!A2:A10000)"),
+ ('Rejections received', "=COUNTA('18_Rejections'!A2:A10000)"),
  ('Duplicate applications prevented', "=COUNTA('20_Duplicates'!A2:A10000)"),
  ('Bounced / failed emails logged', "=COUNTA('19_Bounced_Emails'!A2:A10000)"),
 ]
@@ -266,19 +268,36 @@ ws.append(['Company','Date','From','Subject','Summary','Action required'])
 style_header_row(ws, 1, 6)
 ws.freeze_panes='A2'
 for col, wd in zip('ABCDEF',[26,14,34,44,60,44]): ws.column_dimensions[col].width = wd
-ws.cell(row=2, column=1, value='No recruiter replies logged yet (as of 2027-01-02).').font = Font(italic=True, size=9, color='666666')
+replies = [
+ ['Aanyor Technology (SocioLedger), Surat','2027-01-02','Dinesh Rabara <hello@aanyor.com> (cc hr@aanyor.com)','Re: Software Developer Intern / Fresher – Abhishek Kumar','Openings: React + Laravel developers, Manual QA, Client Support. Process: apply on socioledger.com, sign up, identify 2 platform bugs before interview; details required (CTC/notice/on-site).','Reply SENT 2027-01-02 (msg 1a2d671110ee70f5): fresher CTC negotiable, immediate notice, Surat on-site OK. Candidate must complete socioledger.com signup + bug hunt; then in-person interview (Surat). OUTSIDE NOIDA'],
+ ['Nexvia Technologies, Hyderabad','2027-01-02','info@nexviatechnologies.in','Re: Follow-up | Python Programming Internship','Client-based project opportunities vs standard internship; selection on skills/consistency/project quality; laptop provided if selected; possible PPO for strong performers.','Acknowledgment SENT 2027-01-02 (msg 1a2d6712027bf42d) asking for next steps/timeline. HYDERABAD — outside Noida scope'],
+ ['ElyteSpark Innovations ("IBM partner")','2027-01-02','sandhya@elytespark.com','Re: Internship Program – Application Details','FEE-BASED: ₹4,000–₹7,000 program fee; performance stipend up to ₹15,000 only after completion; NO job/placement guarantee.','DO NOT PAY. Not employment. No further engagement. Closed by candidate preference'],
+ ['CaratLane Trading (Freshdesk)','2027-01-02','contactus@caratlane.com','Ticket Resolved – Application for Software Engineer','Automated freshdesk ticket-resolved satisfaction survey. Not a decision.','No action required (optional: fill the survey)'],
+]
+for r in replies:
+    for i, v in enumerate(r, start=1):
+        cell = ws.cell(row=replies.index(r)+2, column=i, value=v); cell.border = BORDER; cell.font = Font(size=8); cell.alignment = Alignment(wrap_text=True, vertical='center')
+ws.freeze_panes='A2'; ws.auto_filter.ref=f'A1:F{len(replies)+1}'
 
 ws = wb.create_sheet('17_Interviews')
 ws.append(['Company','Role','Date','Mode','Interviewer','Status','Notes'])
 style_header_row(ws, 1, 7); ws.freeze_panes='A2'
 for col, wd in zip('ABCDEFG',[26,30,14,18,26,18,60]): ws.column_dimensions[col].width = wd
-ws.cell(row=2, column=1, value='No interviews scheduled yet (as of 2027-01-02).').font = Font(italic=True, size=9, color='666666')
+ws.cell(row=2, column=1, value='No interviews scheduled yet (as of 2027-01-02). Candidate applied to SocioLedger bug-challenge (potential in-person, Surat) and awaits Aanyor/Nexvia shortlist decisions.').font = Font(italic=True, size=9, color='666666')
 
 ws = wb.create_sheet('18_Rejections')
 ws.append(['Company','Date','From','Subject','Notes'])
 style_header_row(ws, 1, 5); ws.freeze_panes='A2'
 for col, wd in zip('ABCDE',[26,14,34,44,60]): ws.column_dimensions[col].width = wd
-ws.cell(row=2, column=1, value='No rejections logged yet (as of 2027-01-02).').font = Font(italic=True, size=9, color='666666')
+rej = [
+ ['MachineAstro','2027-01-02','Keval Jani <reception@machineastro.com>','Re: Technical Test Paper Embedded Firmware Intern','Not selected for the Firmware Internship (msg 1a2d594be681d65f). Do not reapply this cycle'],
+ ['MECHINT','2027-01-02','Inquiry MI <inquiry@mechint.in>','Re: Follow-up on Junior Technical Engineer application','Junior Technical Engineer role is not open to 2027 CSE graduates (msg 1a2d54f562b8d445). Do not reapply this cycle'],
+ ['Janyu Technology (JanyuTech)','2027-01-02','Human Capital <hr@janyutech.com>','Re: TECHNICAL INTERVIEW FOR INTERNSHIP','Opportunity given to "needy one" after candidate indicated a joined elsewhere (msg 1a2d55875079af48). Do not reapply this cycle'],
+]
+for r in rej:
+    for i, v in enumerate(r, start=1):
+        cell = ws.cell(row=rej.index(r)+2, column=i, value=v); cell.border = BORDER; cell.font = Font(size=8); cell.alignment = Alignment(wrap_text=True, vertical='center')
+ws.freeze_panes='A2'; ws.auto_filter.ref=f'A1:E{len(rej)+1}'
 
 bounced = [
  ['recruiter@multipliersolutions.com','Failure notice 1a2d52917adf0acc','Address not found','Do not send; mark Invalid'],
