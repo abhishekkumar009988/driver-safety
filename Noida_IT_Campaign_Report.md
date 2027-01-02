@@ -92,3 +92,32 @@ Appinventiv (2026-06-12, 19ebf922edb1045d); Akshora AI Labs ×3 (2026-10-23 / 20
 - Genpact Noida 2027-batch roles (22 Dec listing, Ref via careersat.tech) and 2027-batch full-time drives closing early 2027
 - Burn-down across MCA NIC 722/7290/62013/62099/62090 codes (6,000+ Noida entities) — needs bulk data, not screen scraping
 - All Gmail-bounced follow-ups — confirm none of today's sends bounce (auto-notices appear ~1–2 days)
+
+## Continued again (2027-01-02, night) — User-supplied verified PDF list: 29 strictly-Noida companies
+User uploaded `Noida_IT_Companies_Verified_HR_Emails_Only.pdf` — 32 strictly-Noida companies, only officially published HR/recruitment emails (zero guessed addresses), sorted by match score. Candidate instruction: "all company ko mail kardo" (email every company on the list).
+
+**Sent (15) — all 2027-01-02, embedded resume unless noted:**
+| Company | Email | Role applied | Msg ID |
+|---|---|---|---|
+| Johnnette Technologies | recruitment@johnnette.com | R&D Intern (Electronics/Embedded), 2024–27 batch | 1a2d68a9146531e5 |
+| Vecmocon Technologies | hiring@vecmocon.com | Systems / Embedded Software Engineer (QR smart-EV-charging pitch) | 1a2d68acf92c1f50 |
+| Champion Semiconductor | champ@championsemi.com | Embedded Firmware Intern (2 openings) | 1a2d68b0d5ccf23d |
+| Aktoria Robotics (YC, $6M seed) | founders@aktoria.com | Robotics Field Engineer (₹4–8 LPA) | 1a2d68b4aa525781 |
+| TestRight Nanosystems | info@testright.in | Junior SW Developer / Embedded Engineer (Software_Engineer resume) | 1a2d68b866350fc8 |
+| PsiBorg Technologies | info@psiborg.in | Embedded Developer / Node.js Developer | 1a2d68bd2cb693ec |
+| ioTech Designs | jobs@iotech.biz | Embedded SW Engineer (RTOS/C/WiFi/SPI) | 1a2d68c2cf10067d |
+| Adequate Infosoft | contact@adequateinfosoft.com | Embedded Firmware Engineer (ESP32/STM32) | 1a2d68c67943c7e1 |
+| Maxtra Technologies | hr@maxtratechnologies.com | AI/ML Developer (5 vacancies) + Trainee QA (AI_ML resume) | 1a2d68ca19cdd8ae |
+| Prayukti Development / Mellow Vault | support@mellowvault.com | SDE Intern/Fresher, Node.js/TS (₹2–5 LPA; Full_Stack resume) | 1a2d68cdbbc1ac57 |
+| Trakbond | support@trakbond.com | Embedded Electronics Engineer + open-CV pool | 1a2d68e591a9329f |
+| Cogmac Technologies | contact@cogmac.com | Embedded Hardware Engineer | 1a2d68e8abf8347a |
+| Indowings (UAV/Drone) | hr@indowings.com | Embedded/Robotics — proactive application | 1a2d68ebdd50180a |
+| STEMROBO Technologies | abhinav.gupta@stemrobo.com (cc saket@stemrobo.com) | Robotics/IoT/AI — proactive | 1a2d68ef0a92b99c |
+| Aerosys Aviation | career@aerosysaviation.com | Embedded/Software Intern or Junior Engineer — proactive | 1a2d68f23d6c0b49 |
+
+**Drafted but NOT SENT (14) — Gmail send rate limit reached 2027-01-02; resumes attached, bodies ready:**
+DTown Robotics (r-3464515531396456720), WAM Electronics via official support@wamelectronics.com — hr@wamelectronics.com deliberately NOT used (third-party ElectronicsForU notice) (r383514295649919646), GeoSys — Info@Geosys.in (r3422436438626608665), **Neometrix Defence** — walk-in Sundays 11–4 until 2027-02-28, ₹4–6 LPA, **3-YEAR BOND** — draft asks for bond terms before committing; walk-in NOT attended (r-4384580696576078723), Demand AI (r-323216771021064447), Eurys Infosystems — Trainee Mobile/AI Apps (r5027673812144198127), Wildnet Technologies (r-3771342531893893904), Manupatra — Python/Search/Elasticsearch (r2818018507360346676), All e Technologies — achaudhary@alletec.com (r-5977836857340426231), Interra — info@interrait.com (r3211053601921836390), Nucleus Software (proactive) (r-5117637928000718083), GlobalLogic (proactive) (r-1926173677000269876), Birlasoft (proactive) (r5047407019160811722), **Wish Geeks** — listed UNPAID, draft asks for paid stipend/PPO terms first (r-6788436152054695699).
+
+**Skipped (already applied earlier, never re-contact):** Akshora AI Labs, Suretek Infosoft, Appinventiv.
+**Sent-resume map:** Embedded_IoT for embedded/UAV/robotics tracks; AI_ML for Maxtra/Demand AI/Manupatra; Full_Stack_Developer for Prayukti/Eurys/Wildnet/Wish Geeks; Software_Engineer for TestRight/Nucleus/GlobalLogic/Birlasoft/All e Tech/Interra.
+**Counts after this batch:** 2027-01-02 totals = 30 applications + 1 IKGPTU placement-cell inquiry + 2 recruiter-reply emails = 33 emails sent; master CSV 58 records; sent log 46 records; 25 tracker sheets rebuilt (sheet 13 auto-includes the 15; sheet 14 pending +14 drafts; dashboard note updated). 500+ target still NOT met. **Inbox page 2 unscanned. Follow-ups not yet run for today's sends.**

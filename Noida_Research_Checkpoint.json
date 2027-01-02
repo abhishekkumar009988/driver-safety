@@ -1,6 +1,6 @@
 {
   "session_started": "2027-01-02T06:59:17+00:00",
-  "last_updated": "2027-01-02T11:45Z",
+  "last_updated": "2027-01-02T13:25Z",
   "current_stage": "discovery + incremental verified sends",
   "last_processed_company": null,
   "last_completed_sector": null,
@@ -43,7 +43,22 @@
     "1a2d6644a3f01b68",
     "1a2d6652496c18dc",
     "1a2d671110ee70f5",
-    "1a2d6712027bf42d"
+    "1a2d6712027bf42d",
+    "1a2d68a9146531e5",
+    "1a2d68acf92c1f50",
+    "1a2d68b0d5ccf23d",
+    "1a2d68b4aa525781",
+    "1a2d68b866350fc8",
+    "1a2d68bd2cb693ec",
+    "1a2d68c2cf10067d",
+    "1a2d68c67943c7e1",
+    "1a2d68ca19cdd8ae",
+    "1a2d68cdbbc1ac57",
+    "1a2d68e591a9329f",
+    "1a2d68e8abf8347a",
+    "1a2d68ebdd50180a",
+    "1a2d68ef0a92b99c",
+    "1a2d68f23d6c0b49"
   ],
   "unsent_applications": [],
   "failed_applications": [],
@@ -60,5 +75,5 @@
     "Abhishek_Kumar_QA_Automation.pdf",
     "Abhishek_Kumar_Software_Engineer.pdf"
   ],
-  "notes": "Prior applications exist in Sent (est. 201 messages in:sent query earlier). Duplicate checks mandatory before each send."
+  "notes": "2027-01-02 PDF batch (Noida_IT_Companies_Verified_HR_Emails_Only.pdf, 32 strictly-Noida companies, officially published HR emails): 15 applications SENT 2027-01-02 evening/afternoon (Johnnette, Vecmocon, Champion Semiconductor, Aktoria, TestRight, PsiBorg, ioTech, Adequate Infosoft, Maxtra, Prayukti/Mellow Vault, Trakbond, Cogmac, Indowings, STEMROBO, Aerosys). 14 further applications DRAFTED but NOT SENT \u2014 Gmail send rate limit reached (DTown, WAM, GeoSys, Neometrix, Demand AI, Eurys, Wildnet, Manupatra, All e Technologies, Interra, Nucleus, GlobalLogic, Birlasoft, Wish Geeks). 3 PDF companies SKIPPED (already applied: Akshora, Suretek, Appinventiv). WAM used official support@ (hr@ is third-party). Neometrix draft asks for 3-yr BOND terms; Wish Geeks draft asks for PAID terms. 2027-01-02 totals: 30 applications + 1 IKGPTU inquiry + 2 recruiter-reply emails = 33 sent; 32 companies applied to today overall incl. morning batch."
 }
