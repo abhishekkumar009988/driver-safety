@@ -243,6 +243,11 @@ pending = [
  ['EXL','QA Test Engineer (B1) Noida, 0–2 yrs (~₹3 LPA)','EXL careers portal','https://www.joblaggayi.in/locations/noida','Portal application — not yet submitted'],
  ['EY','Oracle Cloud Infrastructure Admin – Database, Noida, 0–2 yrs','EY careers portal','https://freshershunt.in/capgemini-associate-software-engineer-2026/','Portal application — not yet submitted'],
  ['Mellow Vault','Software Developer (Fresher), remote, ₹3–4 LPA, apply by 2027-06-05','Internshala application','https://internshala.com/job/detail/fresher-remote-software-developer-fresher-job-at-mellow-vault1796754665','Portal application — not yet submitted'],
+ ['Genpact (Tech Associate, Application Development 5A)','Noida · 2026–27 batch · 0–1 yr · internship track, posted 2026-12-22','careersat.tech employer-linked application page (Genpact careers portal)','https://careersat.tech/jobs/genpact-tech-associate-application-development-5a-2026-12-22','Portal application — not yet submitted'],
+ ['Genpact (Technical Associate, Cloud & Platform 5A)','Noida · posted 2026-12-16 · Application Support Level 5','Genpact careers portal','https://careersat.tech/jobs/batch/2027/delhi-ncr','Portal application — not yet submitted'],
+ ['HCLTech (SME-Support & Ops ServiceNow)','Noida · batch 2025–27 · posted 2026-12-31','HCLTech careers portal','https://careersat.tech/jobs/hcltech-sme-support-and-ops-servicenow','Portal application — not yet submitted'],
+ ['Infosys Systems Engineer (2027 batch)','2027 batch only; ~₹3.6 LPA; 60% CGPA all levels; surveys.infosysapps.com form; TPO co-registration advised','Official Infosys SE 2027 registration form','https://freshershunt.in/infosys-off-campus-drive-2027/','Form — not submitted by assistant (needs candidate to register + TPO nomination)'],
+ ['HCLTech Off-Campus Drive (Graduate Trainee, Global Service Desk)','Pan India incl. Noida · 2024–26 grads · 60% in 10th/12th/UG · 12-mo service agreement, ₹50,000 bond','HCLTech Microsoft Form','https://freshershunt.in/hcltech-off-campus-drive-2027/','NOT APPLIED — 2027 batch likely ineligible (form lists 2024–26); also ₹50k bond — candidate decision'],
 ]
 ws = wb.create_sheet('14_Applications_Pending')
 for i, h in enumerate(['Company','Role / Details','Channel','Source URL','Status'], start=1): ws.cell(row=1, column=i, value=h)
@@ -303,6 +308,8 @@ bounced = [
  ['jobs@aztecsoft.com','Delay notice 1a2d0e6c0bf7e372','Temporary delivery problem (Aztec)','Monitor'],
  ['opportunities@hpsblr.soft.net','Delay notice 1a2d0e013fa5e5f5','Temporary delivery problem (HPS India)','Monitor'],
  ['jobs@webxi.com','Delay notice 1a2d0de3aa635a37','Temporary delivery problem (WebX)','Monitor'],
+ ['careers@velsof.com','see 2026-10-31 send','Delivered (no notice)','OK'],
+ ['kiran@bharatisoft.in','Delay notice 1a2d616445273e59','Temporary delivery problem (Bharati Soft; thread 1a2260ba54300949)','Monitor — do NOT resend; if permanent failure, mark Invalid'],
 ]
 ws = wb.create_sheet('19_Bounced_Emails')
 for i, h in enumerate(['Address','Evidence (Gmail ID)','Reason','Action'], start=1): ws.cell(row=1, column=i, value=h)

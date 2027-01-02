@@ -26,12 +26,22 @@
 | 3 | Eastcore Technologies (Sec 63) | manojkrs29@gmail.com (U72900UP2016PTC083784) | 1a2d539a75ded68f |
 | 3 | Legalsubmit India (Sec 62) | varunpathak123@gmail.com (U72900UP2016PTC085191) | 1a2d539eca17e2ba |
 
+## Continued (2027-01-02, later)
+- **IKGPTU Centre for Research & Advancement (placements) emailed** — placements@ptu.ac.in, msg 1a2d6644a3f01b68: requested 2027-batch off-campus registration process, Infosys SE 2027 form guidance, and eligibility rules. **This closes the "TPO channel not yet engaged" gap.**
+- Sent-log CSV completed: 17 prior sends merged → **31 application records** (14 sent today + 17 known prior).
+- Bounce scan (newer_than:2d): only NEW item is a delay notice for **kiran@bharatisoft.in** (DSN 1a2d616445273e59, retry for 67h, thread 1a2260ba54300949) → monitor; do NOT resend. **No failure/delay notices for any of the 14 sends made today.**
+- careersat.tech 2027-batch board (live 2027-01-02; 108 roles / 88 companies / 21 Delhi NCR): **Genpact Noida** — Tech Associate Application Development 5A (posted 2026-12-22, 2026–27 batch, 0–1 yr); Genpact Technical Associate – Cloud & Platform 5A / Application Support Level 5 (2026-12-16); **HCLTech Noida** — SME-Support & Ops ServiceNow (batch 2025–27, 2026-12-31). All employer-portal applications — **not submitted by assistant**; logged in tracker pending sheet.
+- HCLTech Graduate Trainee (Global Service Desk, Pan India incl. Noida): Microsoft Form opt-in; 2024–26 graduates + 60% in 10th/12th/UG; 12-month service agreement with ₹50,000 bond → **NOT applied; 2027 batch likely ineligible and bond is candidate's decision.**
+- Falcon Ebiz / ZaubaCorp : masking is near-universal; screen searches yield ~0–2 usable unmasked emails per page; recorded as source-coverage gap — real census needs bulk MCA data (data.gov.in / MCA21), which is not screen-scrapable here.
+- Tracker rebuilt with updated pending sheet (11 rows) and bounced/delay sheet (10 rows); master CSV unchanged (22 companies).
+- **500+ target remains unmet** — 31 application records + 1 placement-cell inquiry. Honest position unchanged.
+
 ## Known applications NOT sent this session (already in Gmail Sent — never re-sent)
 Appinventiv (2026-06-12, 19ebf922edb1045d); Akshora AI Labs ×3 (2026-10-23 / 2026-11-27 / 2026-12-30); Suretek Infosoft ×3 (2026-11-20 / 2026-12-23 / 2026-12-30); Impressico (2026-10-29, 1a1876ddb212419c); AppSquadz (2026-10-29, 1a1876efcb206358); Marquis Technologies (2026-11-08, 1a1bb9183a7886ca); Tele Mune ×3 (2026-11-20 / 2026-12-23 / 2026-12-30); CodeStore ×2 (2026-12-24 / 2026-12-30); Agatsa Software (2026-10-23, 1a16955c1b76db7b); Velocity Software Solutions (2026-10-31, 1a18e7e716165417).
 
 ## Tracker totals (as of this report)
 - 22 company records in master CSV / 02_All_Companies
-- 31 application records in 13_Applications_Sent (14 today + 17 known prior)
+- 31 application records in 13_Applications_Sent (14 today (14 applications) + 17 known prior + 1 inquiry)
 - 25 sheets: dashboard, all-companies, registered, hidden, new startups, active hiring, fresher jobs, paid internships, walk-ins, campus drives, HR & founder contacts, sent, pending, follow-ups, replies, interviews, rejections, bounced emails, duplicates, unverified, sector analysis (with chart), source coverage, NCR supplementary, checkpoints
 
 ## Exclusions / skips (documented in Research Log)
@@ -51,9 +61,9 @@ Appinventiv (2026-06-12, 19ebf922edb1045d); Akshora AI Labs ×3 (2026-10-23 / 20
 - Out-of-scope geographies: Delhi (Patel Nagar full-stack ₹3–5L IT startup), Greater Noida (UNB Infotech, Acmedian, Global Savian — low pay), Varanasi (S S Software)
 
 ## Honest gap assessment
-1. **500+ applications: not close.** ~31 applications on record (14 today + 17 known prior). MCA/ZaubaCorp yields ~2–5 usable unmasked emails per search page; exhaustive census of the 6,000+ registered Noida IT entities requires bulk MCA data (data.gov.in / MCA21 bulk downloads) or STPI/NSEZ directories — not yet executed.
+1. **500+ applications: not close.** ~31 application records + 1 placement-cell inquiry (14 today (14 applications) + 17 known prior + 1 inquiry). MCA/ZaubaCorp yields ~2–5 usable unmasked emails per search page; exhaustive census of the 6,000+ registered Noida IT entities requires bulk MCA data (data.gov.in / MCA21 bulk downloads) or STPI/NSEZ directories — not yet executed.
 2. **Portal-only leads not submitted** (no tooling to complete external forms): Infosys 2027 SE registration form (surveys.infosysapps.com — live, unconfirmed for off-campus), Capgemini 536338, KiwiTech (candidhr.ai), Webkul (web form), Genpact/HCLTech/EXL/EY/NEC via portals, HCLTech Graduate Trainee MS Form (Pan India, Noida listed; 2024–26 grads + 60% in 10th/12th/UG; 12-month service agreement with ₹50,000 bond — NOT applied; candidate is 2027 batch, likely ineligible per the form's own rules), Cognizant GenC (registration closed 9 Dec 2026).
-3. **IKGPTU campus T&P channel** — the single highest-leverage official route for the candidate (own university; off-campus drives via TPO; e.g., Cognizant on-campus is the college route) — not yet engaged this session.
+3. ~~IKGPTU campus T&P channel — not yet engaged~~**Engaged 2027-01-02**: inquiry sent to official university placement cell (placements@ptu.ac.in, msg 1a2d6644a3f01b68). Any reply will route campus/off-campus drives to the candidate properly.
 4. **Discovery breadth** — Justdial/IndiaMART/Google Maps sector-by-sector sweep, GoodFirms/Clutch/ITProfiles full list, Inc42/Tracxn startup lists, recruitment-agency boards (TalentTwins, Zyoin) — pending.
 
 ## What to verify / decide next
