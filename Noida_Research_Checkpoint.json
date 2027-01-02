@@ -1,0 +1,60 @@
+{
+  "session_started": "2027-01-02T06:59:17+00:00",
+  "last_updated": "2027-01-02T09:00Z",
+  "current_stage": "discovery + incremental verified sends",
+  "last_processed_company": null,
+  "last_completed_sector": null,
+  "last_search_query": "initial web discovery batch (Dec 2026/Jan 2027 pages)",
+  "completed_research_sources": [
+    "web search (jobleadfreshers portals)",
+    "internshala listings",
+    "clutch profiles (sampled)"
+  ],
+  "remaining_research_sources": [
+    "MCA/ZaubaCorp/Tofler company master data",
+    "Justdial",
+    "GoodFirms/DesignRush/TechBehemoths",
+    "Naukri/Indeed/Glassdoor/LinkedIn Jobs",
+    "company careers pages",
+    "STPI/NSEZ directories",
+    "Data.gov.in datasets",
+    "college placement notices",
+    "social media job posts"
+  ],
+  "verified_contacts": [],
+  "sent_message_ids": [
+    "1a2d5329f0f08f75",
+    "1a2d532a61296478",
+    "1a2d5336bc8b6fc3",
+    "1a2d53371ae7be05",
+    "1a2d5337ba323016",
+    "1a2d5336bc8b6fc3",
+    "1a2d53371ae7be05",
+    "1a2d5337ba323016",
+    "1a2d536f97924d4c",
+    "1a2d536fb5aed031",
+    "1a2d5375df2e0bcd",
+    "1a2d537a269bb7e1",
+    "1a2d537e77b88176",
+    "1a2d5391ca3d3e7f",
+    "1a2d53963ceb57db",
+    "1a2d539a75ded68f",
+    "1a2d539eca17e2ba"
+  ],
+  "unsent_applications": [],
+  "failed_applications": [],
+  "followups": [],
+  "pending_verification": [],
+  "gmail_account": "abhishekkumar0052001@gmail.com",
+  "prior_sent_estimate_from_api": 201,
+  "resume_files": [
+    "Abhishek_Kumar_AI_ML.pdf",
+    "Abhishek_Kumar_Data_Analyst.pdf",
+    "Abhishek_Kumar_Embedded_IoT.pdf",
+    "Abhishek_Kumar_Full_Stack_Developer.pdf",
+    "Abhishek_Kumar_Python_Developer.pdf",
+    "Abhishek_Kumar_QA_Automation.pdf",
+    "Abhishek_Kumar_Software_Engineer.pdf"
+  ],
+  "notes": "Prior applications exist in Sent (est. 201 messages in:sent query earlier). Duplicate checks mandatory before each send."
+}

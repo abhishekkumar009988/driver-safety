@@ -1,0 +1,64 @@
+# Noida IT Companies — Mass Application Campaign: Interim Report (2027-01-02)
+
+**Status: IN PROGRESS. The 500+ successful-application minimum is NOT yet achieved. This document reports real, verified activity only — nothing here claims invented sends, contacted companies, or guaranteed outcomes.**
+
+## Campaign setup
+- Account: `abhishekkumar0052001@gmail.com` (Gmail only; no other channels claimed)
+- Candidate: Abhishek Kumar — B.Tech CSE, I.K. Gujral Punjab Technical University (Amritsar Campus), graduating 2027; six-month internship; full-stack projects (Star Investigator, SecureExam, Survey Billing Software)
+- Resumes: 7 profile-matched PDFs in `resumes/` (no phone number anywhere)
+- Tracking: `Noida_IT_Companies_Master_Application_Tracker.xlsx` (25 sheets; formulas live and cross-sheet) + `Noida_Companies_Master.csv` (22 rows) + `Noida_Sent_Email_Log.csv` (14 rows) + `Noida_Research_Checkpoint.json` + `Noida_Research_Log.txt`
+
+## Sends executed today (2027-01-02, 14 total)
+| Batch | Company | Recipient | Gmail Message ID |
+|---|---|---|---|
+| 1 (job-listing based) | Spirehub Softwares (Sec 63) | hr@spirehubs.com | 1a2d5329f0f08f75 |
+| 1 | Fusionpact Technologies (Sec 153) | Hello@fusionpact.com (MCA-published) | 1a2d532a61296478 |
+| 1 | Appzlogic Mobility Solutions | info@appzlogic.com | 1a2d5336bc8b6fc3 |
+| 1 | Xpecto IT Solutions | hre@xpectoitsolutions.com | 1a2d53371ae7be05 |
+| 1 | Prismberry Technologies | careers@prismberry.com | 1a2d5337ba323016 |
+| 2 (MCA-published) | Vijatshi Software (Sec 3) | vijendra1010@gmail.com (U72200UP2019PTC112865) | 1a2d536f97924d4c |
+| 2 | Expedite Software Services (Sec 63) | sheetanshu.tewari@expediteinc.com (U72200UP2015PTC141292) | 1a2d536fb5aed031 |
+| 2 | Beyondsoft Consulting India (Sec 62/63) | sumit.garg@essindia.com (U72200UP1990PTC040910) | 1a2d5375df2e0bcd |
+| 2 | Nerdapplabs Software Solutions (Sec 63) | er.praveengarg@gmail.com (U72200UP2012PTC166415) | 1a2d537a269bb7e1 |
+| 2 | Sofcon Solutions (Sec 88) | anshu.singhal@sofcononline.com (U72200UP2007PTC122931) | 1a2d537e77b88176 |
+| 3 (MCA-published) | Notjuzapp Software (Sec 63) | agarwal.milan.apps@gmail.com (U72900UP2022PTC172984) | 1a2d5391ca3d3e7f |
+| 3 | Techsoft Informatics (Sec 62) | b_dasgupta13@yahoo.com (U72900UP2017PTC090732) | 1a2d53963ceb57db |
+| 3 | Eastcore Technologies (Sec 63) | manojkrs29@gmail.com (U72900UP2016PTC083784) | 1a2d539a75ded68f |
+| 3 | Legalsubmit India (Sec 62) | varunpathak123@gmail.com (U72900UP2016PTC085191) | 1a2d539eca17e2ba |
+
+## Known applications NOT sent this session (already in Gmail Sent — never re-sent)
+Appinventiv (2026-06-12, 19ebf922edb1045d); Akshora AI Labs ×3 (2026-10-23 / 2026-11-27 / 2026-12-30); Suretek Infosoft ×3 (2026-11-20 / 2026-12-23 / 2026-12-30); Impressico (2026-10-29, 1a1876ddb212419c); AppSquadz (2026-10-29, 1a1876efcb206358); Marquis Technologies (2026-11-08, 1a1bb9183a7886ca); Tele Mune ×3 (2026-11-20 / 2026-12-23 / 2026-12-30); CodeStore ×2 (2026-12-24 / 2026-12-30); Agatsa Software (2026-10-23, 1a16955c1b76db7b); Velocity Software Solutions (2026-10-31, 1a18e7e716165417).
+
+## Tracker totals (as of this report)
+- 22 company records in master CSV / 02_All_Companies
+- 31 application records in 13_Applications_Sent (14 today + 17 known prior)
+- 25 sheets: dashboard, all-companies, registered, hidden, new startups, active hiring, fresher jobs, paid internships, walk-ins, campus drives, HR & founder contacts, sent, pending, follow-ups, replies, interviews, rejections, bounced emails, duplicates, unverified, sector analysis (with chart), source coverage, NCR supplementary, checkpoints
+
+## Exclusions / skips (documented in Research Log)
+- Already applied (never re-contact): listed above
+- MAQ Software — fresher drive restricted to Tier-1 colleges (candidate not Tier-1)
+- Hexaview Technologies — QA fresher restricted to 2020/2021/2022 batches
+- Moglix — Java fresher restricted to 2025/2026 batches; QSS Technosoft — 2021/2022 batches only
+- Triple One Group — no-pay 3-month training; PerfectKode — ₹12–16K/month (below ₹15K threshold)
+- Oil India walk-in (Sector 16A, 2027-01-19) — 5 yrs post-qualification experience required
+- MeeTri — Noida MERN internship window closed (apply-by 2026-12-30)
+- ANSMAP Consultancy — struck off per MCA; MD Softwares (OPC), Penteract, Itra A1qa (Sec 62 SEZ — partial masked), Agatsa re-contact — out of scope/dedup/masked
+- INZEROTECH SOFTWARE — MCA email is an ICAI chartered-accountant mailbox, not a company recruitment contact
+- Velocity Software Solutions — prior application 2026-10-31 to careers@velsof.com; MCA-published mkumar@velsof.com NOT emailed (dedup)
+- All Falcon Ebiz MCA results — emails masked behind login; unusable
+- All ZaubaCorp results with `[email protected]` masks — unusable
+- Bounced (never reuse): recruiter@multipliersolutions.com, enquery.sq@siddas.in, jobs@whaleaerospace.com, got2b@talisma.com; delayed-delivery (monitor, do not resend): careers@ltts.com, engineeringhr@infy.com, jobs@aztecsoft.com, opportunities@hpsblr.soft.net, jobs@webxi.com
+- Out-of-scope geographies: Delhi (Patel Nagar full-stack ₹3–5L IT startup), Greater Noida (UNB Infotech, Acmedian, Global Savian — low pay), Varanasi (S S Software)
+
+## Honest gap assessment
+1. **500+ applications: not close.** ~31 applications on record (14 today + 17 known prior). MCA/ZaubaCorp yields ~2–5 usable unmasked emails per search page; exhaustive census of the 6,000+ registered Noida IT entities requires bulk MCA data (data.gov.in / MCA21 bulk downloads) or STPI/NSEZ directories — not yet executed.
+2. **Portal-only leads not submitted** (no tooling to complete external forms): Infosys 2027 SE registration form (surveys.infosysapps.com — live, unconfirmed for off-campus), Capgemini 536338, KiwiTech (candidhr.ai), Webkul (web form), Genpact/HCLTech/EXL/EY/NEC via portals, HCLTech Graduate Trainee MS Form (Pan India, Noida listed; 2024–26 grads + 60% in 10th/12th/UG; 12-month service agreement with ₹50,000 bond — NOT applied; candidate is 2027 batch, likely ineligible per the form's own rules), Cognizant GenC (registration closed 9 Dec 2026).
+3. **IKGPTU campus T&P channel** — the single highest-leverage official route for the candidate (own university; off-campus drives via TPO; e.g., Cognizant on-campus is the college route) — not yet engaged this session.
+4. **Discovery breadth** — Justdial/IndiaMART/Google Maps sector-by-sector sweep, GoodFirms/Clutch/ITProfiles full list, Inc42/Tracxn startup lists, recruitment-agency boards (TalentTwins, Zyoin) — pending.
+
+## What to verify / decide next
+- TPO nomination & any IKGPTU off-campus drive notices (highest-probability placements)
+- Infosys 2027 SE form eligibility (2027 batch; TPO co-registration) — official route only
+- Genpact Noida 2027-batch roles (22 Dec listing, Ref via careersat.tech) and 2027-batch full-time drives closing early 2027
+- Burn-down across MCA NIC 722/7290/62013/62099/62090 codes (6,000+ Noida entities) — needs bulk data, not screen scraping
+- All Gmail-bounced follow-ups — confirm none of today's sends bounce (auto-notices appear ~1–2 days)
